@@ -168,7 +168,6 @@ const html = `<!doctype html>
       <h2 class="dialog-title" id="about-title">About defuss</h2>
       <p>defuss is a family of open-source projects by <a href="https://github.com/kyr0">Aron Homberg</a>. It consists of full-stack webdev libraries, developer tools, custom AI models and browser-based inference and web audio libraries.</p>
       <p>The projects work together. For example, <a href="https://search.defuss.org/">defuss-search</a> combines exact matches from <a href="https://lexicalsearch.defuss.org/">lexicalsearch</a> with semantic results from <a href="https://vectorsearch.defuss.org/">vectorsearch</a>.</p>
-      <p>Browse ${count} projects here. Each entry links to its website or README and its source code. The npm badges show the latest published versions.</p>
       ${navLink}
     </article>
   </dialog>
