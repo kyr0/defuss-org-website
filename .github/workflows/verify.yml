@@ -1,0 +1,29 @@
+name: Verify
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24.24.0"
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: "1.4.5"
+      - run: make setup
+      - run: bun x playwright install-deps chromium
+      - run: make verify
+      - name: Check committed Pages files
+        run: |
+          git diff --exit-code -- docs
+          test -z "$(git ls-files --others --exclude-standard docs)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification
+          path: output/

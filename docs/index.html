@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>defuss ecosystem · Open-source projects</title>
+  <meta name="description" content="Open-source libraries and tools for the web, from UI components and databases to AI and audio.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://defuss.org/">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="alternate" type="application/json" title="Project catalog" href="projects.json">
+  <script>(()=>{if(location.protocol!=="file:"){let e=document.createElement("link");e.rel="preload",e.as="font",e.href="assets/inter-latin.woff2",e.type="font/woff2",e.crossOrigin="anonymous",document.head.append(e)}try{if(localStorage.getItem("defuss.org.theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}})();
+</script>
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"defuss ecosystem","url":"https://defuss.org/","description":"Open-source libraries and tools for the web, from UI components and databases to AI and audio.","mainEntity":{"@type":"ItemList","numberOfItems":37,"itemListElement":[{"@type":"ListItem","position":1,"name":"defuss-shadcn","description":"Themeable UI components built with semantic HTML, modern CSS, and vanilla JavaScript.","url":"https://shadcn.defuss.org/"},{"@type":"ListItem","position":2,"name":"defuss-db","description":"An embedded document database with transactions and snapshots in the browser, Node.js, and Bun.","url":"https://db.defuss.org/"},{"@type":"ListItem","position":3,"name":"defuss-vectorsearch","description":"Local semantic search with Winzling text embeddings and a compact 4-bit TurboQuant index.","url":"https://vectorsearch.defuss.org/"},{"@type":"ListItem","position":4,"name":"defuss-audio-processors","description":"Run WebAssembly effects and filters live in an AudioWorklet or render a recording to WAV offline.","url":"https://audio-processors.defuss.org/"},{"@type":"ListItem","position":5,"name":"defuss-rpc","description":"Call server functions from a typed client over Fetch. Stream results and keep JavaScript types intact.","url":"https://rpc.defuss.org/"},{"@type":"ListItem","position":6,"name":"defuss-vae","description":"Turn engineering standards into automated checks that give coding agents a concrete next task.","url":"https://vae.defuss.org/"},{"@type":"ListItem","position":7,"name":"defuss-morph","description":"Patch the live DOM from HTML or JSX while preserving focus, text input, and event listeners.","url":"https://morph.defuss.org/"},{"@type":"ListItem","position":8,"name":"defuss-search","description":"Combine lexical and vector search in one ranking that explains why each document matched.","url":"https://search.defuss.org/"},{"@type":"ListItem","position":9,"name":"defuss-graph","description":"Store typed graphs in defuss-db and explore them with bounded traversal and hybrid retrieval.","url":"https://graph.defuss.org/"},{"@type":"ListItem","position":10,"name":"defuss-drum-machine","description":"Play the DM-808 and DM-909 in WebAssembly. Sequence 16 steps or tap a 909 beat into the microphone.","url":"https://drum-machine.defuss.org/"},{"@type":"ListItem","position":11,"name":"defuss-mcp","description":"Expose TypeScript functions as Model Context Protocol tools over stdio, Express, or Fetch.","url":"https://mcp.defuss.org/"},{"@type":"ListItem","position":12,"name":"defuss-multicore","description":"Run pure functions in parallel using Web Workers in the browser or worker threads in Node.js.","url":"https://multicore.defuss.org/"},{"@type":"ListItem","position":13,"name":"defuss-query","description":"Select DOM elements with CSS and update them with a jQuery-style API powered by defuss-morph.","url":"https://query.defuss.org/"},{"@type":"ListItem","position":14,"name":"defuss-lexicalsearch","description":"Rank words, phrases, and symbols with BM25. Find exact matches, prefixes, and typos as you type.","url":"https://lexicalsearch.defuss.org/"},{"@type":"ListItem","position":15,"name":"defuss-storage","description":"Read, write, and stream large files through one API for native disks, browser OPFS, and memory.","url":"https://storage.defuss.org/"},{"@type":"ListItem","position":16,"name":"defuss-va-synth","description":"Play virtual analog synthesizers in your browser with Web MIDI, presets, and offline WAV export.","url":"https://va-synth.defuss.org/"},{"@type":"ListItem","position":17,"name":"defuss-container","description":"Build a Bun app from a Git commit and run it in its own Linux microVM on your machine.","url":"https://container.defuss.org/"},{"@type":"ListItem","position":18,"name":"defuss-tauri","description":"Package a URL or a built web app as a native desktop or mobile app with a small Rust host.","url":"https://tauri.defuss.org/"},{"@type":"ListItem","position":19,"name":"defuss-dom-router","description":"Coordinate browser navigation with async guards and history controls that work with any renderer.","url":"https://dom-router.defuss.org/"},{"@type":"ListItem","position":20,"name":"defuss-decide","description":"Run typed decisions on text and images locally, from multiple-choice answers to entity extraction.","url":"https://decide.defuss.org/"},{"@type":"ListItem","position":21,"name":"defuss-dataview","description":"Filter, sort, and paginate tables or trees with one JSON descriptor in a page, worker, or server.","url":"https://dataview.defuss.org/"},{"@type":"ListItem","position":22,"name":"defuss-midi-synth","description":"Play General MIDI files with SoundFont samples or emulated OPL3 FM synthesis in WebAssembly.","url":"https://midi-synth.defuss.org/"},{"@type":"ListItem","position":23,"name":"defuss-webrtc","description":"Connect browsers over WebRTC data channels and merge offline edits with a shared CRDT document.","url":"https://webrtc.defuss.org/"},{"@type":"ListItem","position":24,"name":"defuss-brotli","description":"Compress and decompress Brotli data in browsers, Node.js, and Bun, with a multicore CLI.","url":"https://brotli.defuss.org/"},{"@type":"ListItem","position":25,"name":"defuss-i18n","description":"Translate a page using HTML templates while keeping input, focus, and open dialogs in place.","url":"https://i18n.defuss.org/"},{"@type":"ListItem","position":26,"name":"defuss-lid","description":"Identify the language of short texts with compact fastText and CLD3 models that run locally.","url":"https://lid.defuss.org/"},{"@type":"ListItem","position":27,"name":"defuss-dbsonl","description":"Store typed JavaScript values with atomic batches, serializable transactions, and snapshot reads.","url":"https://dbsonl.defuss.org/"},{"@type":"ListItem","position":28,"name":"defuss-music-workstation","description":"Play the LM-1 sample-based workstation with 16 oscillators, layered programs, and an eight-track song player.","url":"https://music-workstation.defuss.org/"},{"@type":"ListItem","position":29,"name":"defuss-serve","description":"Serve a frontend, media files, and API endpoints from one HTTP server in Bun or Node.js.","url":"https://github.com/kyr0/defuss-serve"},{"@type":"ListItem","position":30,"name":"defuss-store","description":"Keep observable state across reloads with validated storage, schema migrations, and cross-tab sync.","url":"https://store.defuss.org/"},{"@type":"ListItem","position":31,"name":"defuss-dson","description":"Round-trip JavaScript values through JSON while preserving types, shared references, and cycles.","url":"https://dson.defuss.org/"},{"@type":"ListItem","position":32,"name":"defuss-backplane","description":"A single abstraction implements all backend services and manages multiple end-user apps and their data.","url":"https://github.com/kyr0/defuss-backplane"},{"@type":"ListItem","position":33,"name":"defuss-auth","description":"Manage sign-ins, sessions, API keys, and service accounts per tenant in Node.js, Bun, and browsers.","url":"https://github.com/kyr0/defuss-auth"},{"@type":"ListItem","position":34,"name":"defuss-scheduler","description":"Schedule durable cron jobs and one-off tasks for workers in Node.js, Bun, or the browser.","url":"https://github.com/kyr0/defuss-scheduler"},{"@type":"ListItem","position":35,"name":"defuss-logs","description":"Write, scan, and rotate structured logs with typed records and Brotli-compressed archives.","url":"https://github.com/kyr0/defuss-logs"},{"@type":"ListItem","position":36,"name":"defuss-vfs","description":"Mount a persistent POSIX file system in JavaScript using local disk or browser storage.","url":"https://github.com/kyr0/defuss-vfs"},{"@type":"ListItem","position":37,"name":"defuss-o11y","description":"Add health probes to Node.js or Bun apps and export metrics in Prometheus or OTLP format.","url":"https://github.com/kyr0/defuss-o11y"}]}}</script>
+  <script src="directory.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#projects">Skip to projects</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true" focusable="false"><defs>
+    <symbol id="i-Activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></symbol>
+    <symbol id="i-AudioLines" viewBox="0 0 24 24"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></symbol>
+    <symbol id="i-BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+    <symbol id="i-Box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-Boxes" viewBox="0 0 24 24"><path d="M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z"/><path d="m7 16.5-4.74-2.85"/><path d="m7 16.5 5-3"/><path d="M7 16.5v5.17"/><path d="M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z"/><path d="m17 16.5-5-3"/><path d="m17 16.5 4.74-2.85"/><path d="M17 16.5v5.17"/><path d="M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z"/><path d="M12 8 7.26 5.15"/><path d="m12 8 4.74-2.85"/><path d="M12 13.5V8"/></symbol>
+    <symbol id="i-Braces" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></symbol>
+    <symbol id="i-BrainCircuit" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M9 13a4.5 4.5 0 0 0 3-4"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M12 13h4"/><path d="M12 18h6a2 2 0 0 1 2 2v1"/><path d="M12 8h8"/><path d="M16 8V5a2 2 0 0 1 2-2"/><circle cx="16" cy="13" r=".5"/><circle cx="18" cy="3" r=".5"/><circle cx="20" cy="21" r=".5"/><circle cx="20" cy="8" r=".5"/></symbol>
+    <symbol id="i-Cable" viewBox="0 0 24 24"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></symbol>
+    <symbol id="i-CalendarClock" viewBox="0 0 24 24"><path d="M16 14v2.2l1.6 1"/><path d="M16 2v4"/><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M3 10h5"/><path d="M8 2v4"/><circle cx="16" cy="16" r="6"/></symbol>
+    <symbol id="i-ChevronUp" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-CircuitBoard" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M11 9h4a2 2 0 0 0 2-2V3"/><circle cx="9" cy="9" r="2"/><path d="M7 21v-4a2 2 0 0 1 2-2h4"/><circle cx="15" cy="15" r="2"/></symbol>
+    <symbol id="i-CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+    <symbol id="i-Command" viewBox="0 0 24 24"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></symbol>
+    <symbol id="i-Cpu" viewBox="0 0 24 24"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></symbol>
+    <symbol id="i-Database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></symbol>
+    <symbol id="i-DatabaseZap" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 15 21.84"/><path d="M21 5V8"/><path d="M21 12L18 17H22L19 22"/><path d="M3 12A9 3 0 0 0 14.59 14.87"/></symbol>
+    <symbol id="i-Drum" viewBox="0 0 24 24"><path d="m2 2 8 8"/><path d="m22 2-8 8"/><ellipse cx="12" cy="9" rx="10" ry="5"/><path d="M7 13.4v7.9"/><path d="M12 14v8"/><path d="M17 13.4v7.9"/><path d="M2 9v8a10 5 0 0 0 20 0V9"/></symbol>
+    <symbol id="i-FileArchive" viewBox="0 0 24 24"><path d="M13.659 22H18a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v11.5"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M8 12v-1"/><path d="M8 18v-2"/><path d="M8 7V6"/><circle cx="8" cy="20" r="2"/></symbol>
+    <symbol id="i-FileText" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+    <symbol id="i-FolderTree" viewBox="0 0 24 24"><path d="M20 10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2.5a1 1 0 0 1-.8-.4l-.9-1.2A1 1 0 0 0 15 3h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"/><path d="M20 21a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-2.9a1 1 0 0 1-.88-.55l-.42-.85a1 1 0 0 0-.92-.6H13a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1Z"/><path d="M3 5a2 2 0 0 0 2 2h3"/><path d="M3 3v13a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-GitHub" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+    <symbol id="i-Globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+    <symbol id="i-HardDrive" viewBox="0 0 24 24"><path d="M10 16h.01"/><path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><path d="M21.946 12.013H2.054"/><path d="M6 16h.01"/></symbol>
+    <symbol id="i-KeyRound" viewBox="0 0 24 24"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+    <symbol id="i-KeyboardMusic" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h4"/><path d="M14 8h.01"/><path d="M18 8h.01"/><path d="M2 12h20"/><path d="M6 12v4"/><path d="M10 12v4"/><path d="M14 12v4"/><path d="M18 12v4"/></symbol>
+    <symbol id="i-Languages" viewBox="0 0 24 24"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></symbol>
+    <symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+    <symbol id="i-Layers2" viewBox="0 0 24 24"><path d="M13 13.74a2 2 0 0 1-2 0L2.5 8.87a1 1 0 0 1 0-1.74L11 2.26a2 2 0 0 1 2 0l8.5 4.87a1 1 0 0 1 0 1.74z"/><path d="m20 14.285 1.5.845a1 1 0 0 1 0 1.74L13 21.74a2 2 0 0 1-2 0l-8.5-4.87a1 1 0 0 1 0-1.74l1.5-.845"/></symbol>
+    <symbol id="i-LayoutGrid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
+    <symbol id="i-List" viewBox="0 0 24 24"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></symbol>
+    <symbol id="i-MonitorSmartphone" viewBox="0 0 24 24"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"/><path d="M10 19v-3.96 3.15"/><path d="M7 19h5"/><rect width="6" height="10" x="16" y="12" rx="2"/></symbol>
+    <symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></symbol>
+    <symbol id="i-Network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+    <symbol id="i-PanelsTopLeft" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></symbol>
+    <symbol id="i-Piano" viewBox="0 0 24 24"><path d="M18.5 8c-1.4 0-2.6-.8-3.2-2A6.87 6.87 0 0 0 2 9v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-8.5C22 9.6 20.4 8 18.5 8"/><path d="M2 14h20"/><path d="M6 14v4"/><path d="M10 14v4"/><path d="M14 14v4"/><path d="M18 14v4"/></symbol>
+    <symbol id="i-Plug" viewBox="0 0 24 24"><path d="M12 22v-5"/><path d="M15 8V2"/><path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z"/><path d="M9 8V2"/></symbol>
+    <symbol id="i-RadioTower" viewBox="0 0 24 24"><path d="M4.9 16.1C1 12.2 1 5.8 4.9 1.9"/><path d="M7.8 4.7a6.14 6.14 0 0 0-.8 7.5"/><circle cx="12" cy="9" r="2"/><path d="M16.2 4.8c2 2 2.26 5.11.8 7.47"/><path d="M19.1 1.9a9.96 9.96 0 0 1 0 14.1"/><path d="M9.5 18h5"/><path d="m8 22 4-11 4 11"/></symbol>
+    <symbol id="i-Route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+    <symbol id="i-ScanSearch" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></symbol>
+    <symbol id="i-ScrollText" viewBox="0 0 24 24"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+    <symbol id="i-SearchX" viewBox="0 0 24 24"><path d="m13.5 8.5-5 5"/><path d="m8.5 8.5 5 5"/><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-Server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></symbol>
+    <symbol id="i-ServerCog" viewBox="0 0 24 24"><path d="m10.852 14.772-.383.923"/><path d="M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923"/><path d="m13.148 9.228.383-.923"/><path d="m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544"/><path d="m14.772 10.852.923-.383"/><path d="m14.772 13.148.923.383"/><path d="M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5"/><path d="M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5"/><path d="M6 18h.01"/><path d="M6 6h.01"/><path d="m9.228 10.852-.923-.383"/><path d="m9.228 13.148-.923.383"/></symbol>
+    <symbol id="i-ShieldCheck" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-SlidersVertical" viewBox="0 0 24 24"><path d="M10 8h4"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M17 16h4"/><path d="M19 12V3"/><path d="M19 21v-5"/><path d="M3 14h4"/><path d="M5 10V3"/><path d="M5 21v-7"/></symbol>
+    <symbol id="i-SquareDashedMousePointer" viewBox="0 0 24 24"><path d="M12.034 12.681a.498.498 0 0 1 .647-.647l9 3.5a.5.5 0 0 1-.033.943l-3.444 1.068a1 1 0 0 0-.66.66l-1.067 3.443a.5.5 0 0 1-.943.033z"/><path d="M5 3a2 2 0 0 0-2 2"/><path d="M19 3a2 2 0 0 1 2 2"/><path d="M5 21a2 2 0 0 1-2-2"/><path d="M9 3h1"/><path d="M9 21h2"/><path d="M14 3h1"/><path d="M3 9v1"/><path d="M21 9v2"/><path d="M3 14v1"/></symbol>
+    <symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+    <symbol id="i-TableProperties" viewBox="0 0 24 24"><path d="M15 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M21 9H3"/><path d="M21 15H3"/></symbol>
+    <symbol id="i-Terminal" viewBox="0 0 24 24"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></symbol>
+    <symbol id="i-TextSearch" viewBox="0 0 24 24"><path d="M21 5H3"/><path d="M10 12H3"/><path d="M10 19H3"/><circle cx="17" cy="15" r="3"/><path d="m21 19-1.9-1.9"/></symbol>
+    <symbol id="i-Waypoints" viewBox="0 0 24 24"><path d="m10.586 5.414-5.172 5.172"/><path d="m18.586 13.414-5.172 5.172"/><path d="M6 12h12"/><circle cx="12" cy="20" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="4" cy="12" r="2"/></symbol>
+    <symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  </defs></svg>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="./index.html" aria-label="defuss home"><img src="assets/mark.svg" width="38" height="38" alt="">defuss</a>
+      <nav aria-label="Main">
+        <a href="#projects" class="projects-nav">Projects</a>
+        <button type="button" class="js-only" id="about" aria-haspopup="dialog">About</button>
+        <span class="separator" aria-hidden="true"></span>
+        <a href="https://github.com/kyr0/defuss" class="github-main" aria-label="defuss on GitHub"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg><span>GitHub</span></a>
+        <button type="button" class="btn square js-only" data-variant="outline" data-size="icon" id="theme" aria-label="Use dark theme" title="Use dark theme"><svg aria-hidden="true" focusable="false" class="icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Moon"/></svg><svg aria-hidden="true" focusable="false" class="icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Sun"/></svg></button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div class="wrap intro">
+        <div class="copy">
+          <h1 id="heading">defuss <span>ecosystem</span></h1>
+          <p>Open-source libraries and tools for the web, from UI components and databases to AI and audio.</p>
+          <form id="finder" role="search" class="js-only" action="#projects">
+            <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Search"/></svg>
+            <input class="input" id="query" name="q" type="search" placeholder="Search projects…" aria-label="Search projects" aria-controls="catalog" autocomplete="off" spellcheck="false" maxlength="160" enterkeyhint="search">
+            <kbd class="kbd" aria-hidden="true" id="shortcut">/</kbd>
+            <button type="button" id="clear" hidden aria-label="Clear search"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-X"/></svg></button>
+          </form>
+        </div>
+        <div class="picture"><svg xmlns="http://www.w3.org/2000/svg" class="ecosystem-art" viewBox="0 0 760 376" fill="none" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="art-cap" x2="0" y2="1"><stop offset="0%" style="stop-color:var(--art-cap)"/><stop offset="100%" style="stop-color:var(--art-cap-end)"/></linearGradient>
+      <linearGradient id="art-side"><stop offset="0%" style="stop-color:var(--art-left-end)"/><stop offset="8%" style="stop-color:var(--art-left)"/><stop offset="40%" style="stop-color:var(--art-left-end)"/><stop offset="49%" style="stop-color:var(--art-corner)"/><stop offset="60%" style="stop-color:var(--art-right)"/><stop offset="100%" style="stop-color:var(--art-right-end)"/></linearGradient>
+      <linearGradient id="art-wall"><stop offset="0%" style="stop-color:#1f6bff"/><stop offset="5%" style="stop-color:#4b9dff"/><stop offset="14%" style="stop-color:#2a78ff"/><stop offset="42%" style="stop-color:#1459fb"/><stop offset="49.5%" style="stop-color:#7cc6ff"/><stop offset="57%" style="stop-color:#1238dc"/><stop offset="92%" style="stop-color:#0a25b0"/><stop offset="100%" style="stop-color:#2a66f2"/></linearGradient>
+      <linearGradient id="art-core"><stop offset="0%" style="stop-color:#5fd2ff"/><stop offset="25%" style="stop-color:#b9f4ff"/><stop offset="49%" style="stop-color:#f0feff"/><stop offset="75%" style="stop-color:#7fdcff"/><stop offset="100%" style="stop-color:#39a9ff"/></linearGradient>
+      <linearGradient id="art-lid" x2="0" y2="1"><stop offset="0%" style="stop-color:#5aa8ff"/><stop offset="38%" style="stop-color:#2a6cff"/><stop offset="100%" style="stop-color:#1546f2"/></linearGradient>
+      <linearGradient id="art-deck" x2="0" y2="1"><stop offset="0%" style="stop-color:#0c33cf"/><stop offset="70%" style="stop-color:#1c5cf6"/><stop offset="100%" style="stop-color:#4fb4ff"/></linearGradient>
+      <linearGradient id="art-bevel"><stop offset="0%" style="stop-color:#58b4ff"/><stop offset="30%" style="stop-color:#a5e0ff"/><stop offset="50%" style="stop-color:#f2fdff"/><stop offset="70%" style="stop-color:#74bdff"/><stop offset="100%" style="stop-color:#3f86ff"/></linearGradient>
+      <linearGradient id="art-shine" x1=".2" x2=".62" y2=".9"><stop stop-color="#fff" stop-opacity=".42"/><stop offset=".46" stop-color="#fff" stop-opacity=".1"/><stop offset=".47" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <filter id="art-soft" x="-40%" y="-60%" width="180%" height="240%"><feGaussianBlur stdDeviation="8"/></filter>
+      <filter id="art-wide" x="-60%" y="-90%" width="220%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+      <pattern id="art-mesh" x="380" y="214" width="72" height="36" patternUnits="userSpaceOnUse"><path class="art-grid" d="M0 0 72 36M0 36 72 0"/></pattern>
+      <radialGradient id="art-wash"><stop offset=".35" stop-color="#fff"/><stop offset=".72" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <mask id="art-fade" x="-160" y="-90" width="1080" height="590" maskUnits="userSpaceOnUse"><ellipse cx="380" cy="200" rx="510" ry="250" fill="url(#art-wash)"/></mask>
+    </defs>
+    <g class="art-board" mask="url(#art-fade)"><path d="M-160-90H920V500H-160z" fill="url(#art-mesh)"/><path class="art-trace" d="M182 97L126.2 69.1Q110 61 126.2 52.9L182 25M146 115L126.2 105.1Q110 97 93.8 105.1L56 124M200 124L291.8 78.1Q308 70 291.8 61.9L254 43M38 223L-17.8 195.1Q-34 187 -50.2 195.1L-106 223M74 241L18.2 268.9Q2 277 -14.2 268.9L-70 241M146 313L72.2 349.9Q56 358 72.2 366.1L128 394M182 331L237.8 358.9Q254 367 270.2 358.9L308 340M344 268L288.2 295.9Q272 304 288.2 312.1L308 322M578 97L633.8 69.1Q650 61 633.8 52.9L578 25M614 115L633.8 105.1Q650 97 666.2 105.1L704 124M560 124L468.2 78.1Q452 70 468.2 61.9L506 43M722 223L777.8 195.1Q794 187 810.2 195.1L866 223M686 241L741.8 268.9Q758 277 774.2 268.9L830 241M614 313L687.8 349.9Q704 358 687.8 366.1L632 394M578 331L522.2 358.9Q506 367 489.8 358.9L452 340M416 268L471.8 295.9Q488 304 471.8 312.1L452 322"/><g transform="translate(182 25)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(56 124)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(254 43)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(-106 223)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(-70 241)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(128 394)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(308 340)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(308 322)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(578 25)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(704 124)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(506 43)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(866 223)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(830 241)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(632 394)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(452 340)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g><g transform="translate(452 322)"><ellipse class="art-ring" rx="4.6" ry="2.3"/><ellipse class="art-dot" rx="2" ry="1"/></g></g><path class="art-halo" d="M182 115L380 214M578 115L380 214M182 313L380 214M578 313L380 214M101 227.5L201.8 177.1Q218 169 234.2 177.1L344 232M101 200.5L201.8 250.9Q218 259 234.2 250.9L344 196M659 227.5L558.2 177.1Q542 169 525.8 177.1L416 232M659 200.5L558.2 250.9Q542 259 525.8 250.9L416 196"/><path class="art-wire" d="M182 115L380 214M578 115L380 214M182 313L380 214M578 313L380 214M101 227.5L201.8 177.1Q218 169 234.2 177.1L344 232M101 200.5L201.8 250.9Q218 259 234.2 250.9L344 196M659 227.5L558.2 177.1Q542 169 525.8 177.1L416 232M659 200.5L558.2 250.9Q542 259 525.8 250.9L416 196"/><g class="art-link" data-group="frontend"><path class="signal" pathLength="100" d="M182 115L380 214" style="animation-delay:-0s"/><g transform="translate(236 142)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="data"><path class="signal" pathLength="100" d="M578 115L380 214" style="animation-delay:-0.66s"/><g transform="translate(524 142)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="audio"><path class="signal" pathLength="100" d="M182 313L380 214" style="animation-delay:-1.32s"/><g transform="translate(272 268)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="backend"><path class="signal" pathLength="100" d="M578 313L380 214" style="animation-delay:-1.98s"/><g transform="translate(488 268)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="tools"><path class="signal" pathLength="100" d="M101 227.5L201.8 177.1Q218 169 234.2 177.1L344 232" style="animation-delay:-2.64s"/><g transform="translate(171.2 192.4)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="tools"><path class="signal" pathLength="100" d="M101 200.5L201.8 250.9Q218 259 234.2 250.9L344 196" style="animation-delay:-3.3s"/><g transform="translate(171.2 235.6)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="ai"><path class="signal" pathLength="100" d="M659 227.5L558.2 177.1Q542 169 525.8 177.1L416 232" style="animation-delay:-3.96s"/><g transform="translate(588.8 192.4)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g class="art-link" data-group="ai"><path class="signal" pathLength="100" d="M659 200.5L558.2 250.9Q542 259 525.8 250.9L416 196" style="animation-delay:-4.62s"/><g transform="translate(588.8 235.6)"><ellipse class="art-ring" rx="5.5" ry="2.75"/><ellipse class="art-dot" rx="2.9" ry="1.45"/></g></g><g transform="translate(182 115)"><g class="art-key" data-group="frontend"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></g></g></g></g><g transform="translate(578 115)"><g class="art-key" data-group="data"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></g></g></g></g><g transform="translate(380 214)"><path class="art-glow" d="M131 0Q131 7.5 116 15L30 58Q0 73 -30 58L-116 15Q-131 7.5 -131 0Q-131 -7.5 -116 -15L-30 -58Q0 -73 30 -58L116 -15Q131 -7.5 131 0Z" transform="translate(0 12)" filter="url(#art-wide)"/><path class="art-cast" d="M120 0Q120 5.5 109 11L22 54.5Q0 65.5 -22 54.5L-109 11Q-120 5.5 -120 0Q-120 -5.5 -109 -11L-22 -54.5Q0 -65.5 22 -54.5L109 -11Q120 -5.5 120 0Z" transform="translate(0 8)" filter="url(#art-soft)"/><g transform="translate(0 -7)"><path d="M120 0Q120 5.5 109 11L22 54.5Q0 65.5 -22 54.5L-109 11Q-120 5.5 -120 0V7Q-120 12.5 -109 18L-22 61.5Q0 72.5 22 61.5L109 18Q120 12.5 120 7Z" fill="url(#art-side)"/><path class="art-edge" d="M120 0Q120 5.5 109 11L22 54.5Q0 65.5 -22 54.5L-109 11Q-120 5.5 -120 0Q-120 -5.5 -109 -11L-22 -54.5Q0 -65.5 22 -54.5L109 -11Q120 -5.5 120 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M120 0Q120 5.5 109 11L22 54.5Q0 65.5 -22 54.5L-109 11Q-120 5.5 -120 0"/></g><g transform="translate(0 -7)"><g transform="translate(0 -13)"><path d="M104 0Q104 4.5 95 9L18 47.5Q0 56.5 -18 47.5L-95 9Q-104 4.5 -104 0V13Q-104 17.5 -95 22L-18 60.5Q0 69.5 18 60.5L95 22Q104 17.5 104 13Z" fill="url(#art-core)"/></g><g transform="translate(0 -37)"><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0V24Q-114 29 -104 34L-20 76Q0 86 20 76L104 34Q114 29 114 24Z" fill="url(#art-wall)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="#021a8a" stroke-opacity=".45" stroke-width="2" transform="translate(0 23)"/><g fill="#9df0ff"><circle cx="-96" cy="26" r="1.7"/><circle cx="-89" cy="29.5" r="1.7"/><circle cx="-82" cy="33" r="1.7"/></g><path d="M-68 40l44 22" stroke="#bfe6ff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/><path d="M52 44v8M59 40.5v8M66 37v8M73 33.5v8M80 30v8M87 26.5v8M94 23v8" stroke="#020f63" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0Q-114 -5 -104 -10L-20 -52Q0 -62 20 -52L104 -10Q114 -5 114 0Z" fill="url(#art-deck)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="url(#art-bevel)" stroke-width="1.6"/></g></g><g transform="translate(0 -44)"><g transform="translate(0 -13)"><path d="M104 0Q104 4.5 95 9L18 47.5Q0 56.5 -18 47.5L-95 9Q-104 4.5 -104 0V13Q-104 17.5 -95 22L-18 60.5Q0 69.5 18 60.5L95 22Q104 17.5 104 13Z" fill="url(#art-core)"/></g><g transform="translate(0 -37)"><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0V24Q-114 29 -104 34L-20 76Q0 86 20 76L104 34Q114 29 114 24Z" fill="url(#art-wall)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="#021a8a" stroke-opacity=".45" stroke-width="2" transform="translate(0 23)"/><g fill="#9df0ff"><circle cx="-96" cy="26" r="1.7"/><circle cx="-89" cy="29.5" r="1.7"/><circle cx="-82" cy="33" r="1.7"/></g><path d="M-68 40l44 22" stroke="#bfe6ff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/><path d="M52 44v8M59 40.5v8M66 37v8M73 33.5v8M80 30v8M87 26.5v8M94 23v8" stroke="#020f63" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0Q-114 -5 -104 -10L-20 -52Q0 -62 20 -52L104 -10Q114 -5 114 0Z" fill="url(#art-deck)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="url(#art-bevel)" stroke-width="1.6"/></g></g><g transform="translate(0 -81)"><g transform="translate(0 -13)"><path d="M104 0Q104 4.5 95 9L18 47.5Q0 56.5 -18 47.5L-95 9Q-104 4.5 -104 0V13Q-104 17.5 -95 22L-18 60.5Q0 69.5 18 60.5L95 22Q104 17.5 104 13Z" fill="url(#art-core)"/></g><g transform="translate(0 -37)"><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0V24Q-114 29 -104 34L-20 76Q0 86 20 76L104 34Q114 29 114 24Z" fill="url(#art-wall)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="#021a8a" stroke-opacity=".45" stroke-width="2" transform="translate(0 23)"/><g fill="#9df0ff"><circle cx="-96" cy="26" r="1.7"/><circle cx="-89" cy="29.5" r="1.7"/><circle cx="-82" cy="33" r="1.7"/></g><path d="M-68 40l44 22" stroke="#bfe6ff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/><path d="M52 44v8M59 40.5v8M66 37v8M73 33.5v8M80 30v8M87 26.5v8M94 23v8" stroke="#020f63" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0Q-114 -5 -104 -10L-20 -52Q0 -62 20 -52L104 -10Q114 -5 114 0Z" fill="url(#art-lid)"/><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0" stroke="url(#art-bevel)" stroke-width="1.6"/></g></g><g transform="translate(0 -118)"><path d="M114 0Q114 5 104 10L20 52Q0 62 -20 52L-104 10Q-114 5 -114 0Q-114 -5 -104 -10L-20 -52Q0 -62 20 -52L104 -10Q114 -5 114 0Z" fill="url(#art-shine)"/><path d="M102 0Q102 4 94 8L16 47Q0 55 -16 47L-94 8Q-102 4 -102 0Q-102 -4 -94 -8L-16 -47Q0 -55 16 -47L94 -8Q102 -4 102 0Z" stroke="#c9edff" stroke-opacity=".38" stroke-width="1.2"/><g transform="translate(0 2.5)"><g fill="none" stroke="#062bb5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="scale(4.7 3.57)translate(-12 -12)"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></g></g><g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" transform="scale(4.7 3.57)translate(-12 -12)"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></g></g></g><g transform="translate(74 214)"><g class="art-key" data-group="tools"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><path d="M12 19h8"/><path d="m4 17 6-6-6-6"/></g></g></g></g><g transform="translate(686 214)"><g class="art-key" data-group="ai"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><path d="m10.586 5.414-5.172 5.172"/><path d="m18.586 13.414-5.172 5.172"/><path d="M6 12h12"/><circle cx="12" cy="20" r="2"/><circle cx="12" cy="4" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="4" cy="12" r="2"/></g></g></g></g><g transform="translate(182 313)"><g class="art-key" data-group="audio"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></g></g></g></g><g transform="translate(578 313)"><g class="art-key" data-group="backend"><path class="art-cast" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" transform="translate(0 9)" filter="url(#art-soft)"/><g transform="translate(0 -3)"><path class="art-base" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V3Q-58 7 -50 11L-16 28Q0 36 16 28L50 11Q58 7 58 3Z"/></g><g transform="translate(0 -20)"><path d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0V17Q-58 21 -50 25L-16 42Q0 50 16 42L50 25Q58 21 58 17Z" fill="url(#art-side)"/><path class="art-edge" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0Q-58 -4 -50 -8L-16 -25Q0 -33 16 -25L50 -8Q58 -4 58 0Z" fill="url(#art-cap)"/><path class="art-rim" d="M58 0Q58 4 50 8L16 25Q0 33 -16 25L-50 8Q-58 4 -58 0"/><path class="art-dish" d="M46.5 0Q46.5 3.25 40 6.5L13 20Q0 26.5 -13 20L-40 6.5Q-46.5 3.25 -46.5 0Q-46.5 -3.25 -40 -6.5L-13 -20Q0 -26.5 13 -20L40 -6.5Q46.5 -3.25 46.5 0Z"/><g fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" transform="scale(2 1.52)translate(-12 -12)"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></g></g></g></g>
+  </svg></div>
+      </div>
+    </section>
+    <section class="wrap directory" id="projects" aria-labelledby="directory-title">
+      <h2 class="sr" id="directory-title">All projects</h2>
+      <div class="toolbar js-only">
+        <div class="filters" role="group" aria-label="Project categories">
+          <button type="button" class="btn filter" data-variant="outline" data-group="all" aria-pressed="true" aria-controls="catalog">All projects<span class="count">37</span></button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="frontend" aria-pressed="false" aria-controls="catalog">Frontend</button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="backend" aria-pressed="false" aria-controls="catalog">Backend</button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="data" aria-pressed="false" aria-controls="catalog">Data</button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="ai" aria-pressed="false" aria-controls="catalog">AI &amp; Search</button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="audio" aria-pressed="false" aria-controls="catalog">Audio</button>
+          <button type="button" class="btn filter" data-variant="outline" data-group="tools" aria-pressed="false" aria-controls="catalog">Dev Tools</button>
+        </div>
+        <div class="modes" role="group" aria-label="View">
+          <button class="btn" data-size="icon" data-variant="ghost" type="button" aria-label="Grid view" title="Grid view" data-mode="grid" aria-controls="catalog" aria-pressed="true"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-LayoutGrid"/></svg></button>
+          <button class="btn" data-size="icon" data-variant="ghost" type="button" aria-label="List view" title="List view" data-mode="list" aria-controls="catalog" aria-pressed="false"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-List"/></svg></button>
+        </div>
+      </div>
+      <div id="result-info" hidden><span id="results"></span><button type="button" id="reset">Reset filters</button></div>
+      <span class="sr" id="status" role="status" aria-live="polite" aria-atomic="true"></span>
+      <ul id="catalog" data-mode="grid" role="list">
+      <li class="card project" data-group="frontend" data-keywords="design system themes css buttons component library ui kit tokens" id="defuss-shadcn">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-PanelsTopLeft"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://shadcn.defuss.org/">defuss-shadcn</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-shadcn" href="https://www.npmjs.com/package/defuss-shadcn" aria-label="defuss-shadcn on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Themeable UI components built with semantic HTML, modern CSS, and vanilla JavaScript.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-shadcn Website" href="https://shadcn.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-shadcn on GitHub" href="https://github.com/kyr0/defuss-shadcn"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="collections documents database opfs storage nosql acid" id="defuss-db">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Database"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://db.defuss.org/">defuss-db</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-db" href="https://www.npmjs.com/package/defuss-db" aria-label="defuss-db on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">An embedded document database with transactions and snapshots in the browser, Node.js, and Bun.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-db Website" href="https://db.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-db on GitHub" href="https://github.com/kyr0/defuss-db"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="ai" data-keywords="semantic vector search multilingual onnx wasm quantization similarity embeddings retrieval" id="defuss-vectorsearch">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Waypoints"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://vectorsearch.defuss.org/">defuss-vectorsearch</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-vectorsearch" href="https://www.npmjs.com/package/defuss-vectorsearch" aria-label="defuss-vectorsearch on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Local semantic search with Winzling text embeddings and a compact 4-bit TurboQuant index.</p>
+        <span class="badge tag" data-variant="secondary">AI &amp; Search</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-vectorsearch Website" href="https://vectorsearch.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-vectorsearch on GitHub" href="https://github.com/kyr0/defuss-vectorsearch"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="audio" data-keywords="dsp effects filters modulators analyzers web audio processing audio processors wasm sound" id="defuss-audio-processors">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-AudioLines"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://audio-processors.defuss.org/">defuss-audio-processors</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-audio-processors" href="https://www.npmjs.com/package/defuss-audio-processors" aria-label="defuss-audio-processors on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Run WebAssembly effects and filters live in an AudioWorklet or render a recording to WAV offline.</p>
+        <span class="badge tag" data-variant="secondary">Audio</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-audio-processors Website" href="https://audio-processors.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-audio-processors on GitHub" href="https://github.com/kyr0/defuss-audio-processors"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="rpc remote procedure calls api fetch generator upload dson typescript client server" id="defuss-rpc">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Cable"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://rpc.defuss.org/">defuss-rpc</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-rpc" href="https://www.npmjs.com/package/defuss-rpc" aria-label="defuss-rpc on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Call server functions from a typed client over Fetch. Stream results and keep JavaScript types intact.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-rpc Website" href="https://rpc.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-rpc on GitHub" href="https://github.com/kyr0/defuss-rpc"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="verified agentic engineering testing quality verification ai agents codex claude code hooks" id="defuss-vae">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ShieldCheck"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://vae.defuss.org/">defuss-vae</a></h3>
+          <a class="badge package-badge source-badge" data-variant="outline" href="https://github.com/kyr0/defuss-vae#readme" aria-label="defuss-vae source and README" title="No public npm package. View the project source."><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-CodeXml"/></svg>Source</a>
+        </div>
+        <p class="card-description">Turn engineering standards into automated checks that give coding agents a concrete next task.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-vae Website" href="https://vae.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-vae on GitHub" href="https://github.com/kyr0/defuss-vae"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="frontend" data-keywords="render diff keyed nodes dom patch components" id="defuss-morph">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Layers"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://morph.defuss.org/">defuss-morph</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-morph" href="https://www.npmjs.com/package/defuss-morph" aria-label="defuss-morph on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Patch the live DOM from HTML or JSX while preserving focus, text input, and event listeners.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-morph Website" href="https://morph.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-morph on GitHub" href="https://github.com/kyr0/defuss-morph"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="ai" data-keywords="hybrid retrieval semantic bm25 fusion rrf colbert rerank text keywords" id="defuss-search">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Search"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://search.defuss.org/">defuss-search</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-search" href="https://www.npmjs.com/package/defuss-search" aria-label="defuss-search on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Combine lexical and vector search in one ranking that explains why each document matched.</p>
+        <span class="badge tag" data-variant="secondary">AI &amp; Search</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-search Website" href="https://search.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-search on GitHub" href="https://github.com/kyr0/defuss-search"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="knowledge graph edges time travel nodes database typescript workers" id="defuss-graph">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Network"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://graph.defuss.org/">defuss-graph</a></h3>
+          <a class="badge package-badge source-badge" data-variant="outline" href="https://github.com/kyr0/defuss-graph#readme" aria-label="defuss-graph source and README" title="No public npm package. View the project source."><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-CodeXml"/></svg>Source</a>
+        </div>
+        <p class="card-description">Store typed graphs in defuss-db and explore them with bounded traversal and hybrid retrieval.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-graph Website" href="https://graph.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-graph on GitHub" href="https://github.com/kyr0/defuss-graph"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="audio" data-keywords="dm-808 dm-909 sequencer rhythm drum machine tap percussion synth music wasm drums" id="defuss-drum-machine">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Drum"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://drum-machine.defuss.org/">defuss-drum-machine</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-drum-machine" href="https://www.npmjs.com/package/defuss-drum-machine" aria-label="defuss-drum-machine on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Play the DM-808 and DM-909 in WebAssembly. Sequence 16 steps or tap a 909 beat into the microphone.</p>
+        <span class="badge tag" data-variant="secondary">Audio</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-drum-machine Website" href="https://drum-machine.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-drum-machine on GitHub" href="https://github.com/kyr0/defuss-drum-machine"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="model context protocol mcp agents ai llms schema tools bunway" id="defuss-mcp">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Plug"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://mcp.defuss.org/">defuss-mcp</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-mcp" href="https://www.npmjs.com/package/defuss-mcp" aria-label="defuss-mcp on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Expose TypeScript functions as Model Context Protocol tools over stdio, Express, or Fetch.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-mcp Website" href="https://mcp.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-mcp on GitHub" href="https://github.com/kyr0/defuss-mcp"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="workers parallel processing cpu map filter reduce typed arrays threads math streaming" id="defuss-multicore">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Cpu"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://multicore.defuss.org/">defuss-multicore</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-multicore" href="https://www.npmjs.com/package/defuss-multicore" aria-label="defuss-multicore on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Run pure functions in parallel using Web Workers in the browser or worker threads in Node.js.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-multicore Website" href="https://multicore.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-multicore on GitHub" href="https://github.com/kyr0/defuss-multicore"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="frontend" data-keywords="jquery dom html selectors events df$ javascript" id="defuss-query">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-SquareDashedMousePointer"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://query.defuss.org/">defuss-query</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-query" href="https://www.npmjs.com/package/defuss-query" aria-label="defuss-query on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Select DOM elements with CSS and update them with a jQuery-style API powered by defuss-morph.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-query Website" href="https://query.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-query on GitHub" href="https://github.com/kyr0/defuss-query"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="ai" data-keywords="lexical search keywords ranking full text literal fuzzy autocomplete spelling" id="defuss-lexicalsearch">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-TextSearch"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://lexicalsearch.defuss.org/">defuss-lexicalsearch</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-lexicalsearch" href="https://www.npmjs.com/package/defuss-lexicalsearch" aria-label="defuss-lexicalsearch on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Rank words, phrases, and symbols with BM25. Find exact matches, prefixes, and typos as you type.</p>
+        <span class="badge tag" data-variant="secondary">AI &amp; Search</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-lexicalsearch Website" href="https://lexicalsearch.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-lexicalsearch on GitHub" href="https://github.com/kyr0/defuss-lexicalsearch"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="filesystem streams random access binary io file system node.js bun" id="defuss-storage">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-HardDrive"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://storage.defuss.org/">defuss-storage</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-storage" href="https://www.npmjs.com/package/defuss-storage" aria-label="defuss-storage on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Read, write, and stream large files through one API for native disks, browser OPFS, and memory.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-storage Website" href="https://storage.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-storage on GitHub" href="https://github.com/kyr0/defuss-storage"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="audio" data-keywords="virtual analogue va synth synthesizer emulation wasm music webassembly audio jl8000 vaccine" id="defuss-va-synth">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-SlidersVertical"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://va-synth.defuss.org/">defuss-va-synth</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-va-synth" href="https://www.npmjs.com/package/defuss-va-synth" aria-label="defuss-va-synth on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Play virtual analog synthesizers in your browser with Web MIDI, presets, and offline WAV export.</p>
+        <span class="badge tag" data-variant="secondary">Audio</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-va-synth Website" href="https://va-synth.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-va-synth on GitHub" href="https://github.com/kyr0/defuss-va-synth"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="container smolvm virtual machine infrastructure daemon devops server backend deployments" id="defuss-container">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Box"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://container.defuss.org/">defuss-container</a></h3>
+          <a class="badge package-badge source-badge" data-variant="outline" href="https://github.com/kyr0/defuss-container#readme" aria-label="defuss-container source and README" title="No public npm package. View the project source."><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-CodeXml"/></svg>Source</a>
+        </div>
+        <p class="card-description">Build a Bun app from a Git commit and run it in its own Linux microVM on your machine.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-container Website" href="https://container.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-container on GitHub" href="https://github.com/kyr0/defuss-container"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="native cli desktop ios macos windows linux android mobile wrapper rust" id="defuss-tauri">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-MonitorSmartphone"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://tauri.defuss.org/">defuss-tauri</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-tauri" href="https://www.npmjs.com/package/defuss-tauri" aria-label="defuss-tauri on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Package a URL or a built web app as a native desktop or mobile app with a small Rust host.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-tauri Website" href="https://tauri.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-tauri on GitHub" href="https://github.com/kyr0/defuss-tauri"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="frontend" data-keywords="routing client side history api urls links spa router" id="defuss-dom-router">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Route"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://dom-router.defuss.org/">defuss-dom-router</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-dom-router" href="https://www.npmjs.com/package/defuss-dom-router" aria-label="defuss-dom-router on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Coordinate browser navigation with async guards and history controls that work with any renderer.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-dom-router Website" href="https://dom-router.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-dom-router on GitHub" href="https://github.com/kyr0/defuss-dom-router"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="ai" data-keywords="classification decisions json entities ocr vision image webgpu onnx machine learning inference probability" id="defuss-decide">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ScanSearch"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://decide.defuss.org/">defuss-decide</a></h3>
+          <a class="badge package-badge source-badge" data-variant="outline" href="https://github.com/kyr0/defuss-decide#readme" aria-label="defuss-decide source and README" title="No public npm package. View the project source."><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-CodeXml"/></svg>Source</a>
+        </div>
+        <p class="card-description">Run typed decisions on text and images locally, from multiple-choice answers to entity extraction.</p>
+        <span class="badge tag" data-variant="secondary">AI &amp; Search</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-decide Website" href="https://decide.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-decide on GitHub" href="https://github.com/kyr0/defuss-decide"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="grid data view lists dson pagination queries filtering sorting tree" id="defuss-dataview">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-TableProperties"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://dataview.defuss.org/">defuss-dataview</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-dataview" href="https://www.npmjs.com/package/defuss-dataview" aria-label="defuss-dataview on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Filter, sort, and paginate tables or trees with one JSON descriptor in a page, worker, or server.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-dataview Website" href="https://dataview.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-dataview on GitHub" href="https://github.com/kyr0/defuss-dataview"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="audio" data-keywords="midi synth web audio synthesizer wasm player retro music sf2 sound blaster" id="defuss-midi-synth">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Piano"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://midi-synth.defuss.org/">defuss-midi-synth</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-midi-synth" href="https://www.npmjs.com/package/defuss-midi-synth" aria-label="defuss-midi-synth on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Play General MIDI files with SoundFont samples or emulated OPL3 FM synthesis in WebAssembly.</p>
+        <span class="badge tag" data-variant="secondary">Audio</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-midi-synth Website" href="https://midi-synth.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-midi-synth on GitHub" href="https://github.com/kyr0/defuss-midi-synth"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="p2p realtime peer to peer mesh sync synchronization replication signaling networking" id="defuss-webrtc">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-RadioTower"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://webrtc.defuss.org/">defuss-webrtc</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-webrtc" href="https://www.npmjs.com/package/defuss-webrtc" aria-label="defuss-webrtc on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Connect browsers over WebRTC data channels and merge offline edits with a shared CRDT document.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-webrtc Website" href="https://webrtc.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-webrtc on GitHub" href="https://github.com/kyr0/defuss-webrtc"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="encoding decoding compression files archives cli" id="defuss-brotli">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-FileArchive"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://brotli.defuss.org/">defuss-brotli</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-brotli" href="https://www.npmjs.com/package/defuss-brotli" aria-label="defuss-brotli on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Compress and decompress Brotli data in browsers, Node.js, and Bun, with a multicore CLI.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-brotli Website" href="https://brotli.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-brotli on GitHub" href="https://github.com/kyr0/defuss-brotli"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="frontend" data-keywords="internationalization localization localisation language multilingual translations templates" id="defuss-i18n">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Languages"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://i18n.defuss.org/">defuss-i18n</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-i18n" href="https://www.npmjs.com/package/defuss-i18n" aria-label="defuss-i18n on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Translate a page using HTML templates while keeping input, focus, and open dialogs in place.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-i18n Website" href="https://i18n.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-i18n on GitHub" href="https://github.com/kyr0/defuss-i18n"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="ai" data-keywords="language detection identification machine learning nlp multilingual browser bun node.js" id="defuss-lid">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Languages"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://lid.defuss.org/">defuss-lid</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-lid" href="https://www.npmjs.com/package/defuss-lid" aria-label="defuss-lid on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Identify the language of short texts with compact fastText and CLD3 models that run locally.</p>
+        <span class="badge tag" data-variant="secondary">AI &amp; Search</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-lid Website" href="https://lid.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-lid on GitHub" href="https://github.com/kyr0/defuss-lid"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="database key value kv dson btree b+tree binary data node.js bun" id="defuss-dbsonl">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-DatabaseZap"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://dbsonl.defuss.org/">defuss-dbsonl</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-dbsonl" href="https://www.npmjs.com/package/defuss-dbsonl" aria-label="defuss-dbsonl on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Store typed JavaScript values with atomic batches, serializable transactions, and snapshot reads.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-dbsonl Website" href="https://dbsonl.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-dbsonl on GitHub" href="https://github.com/kyr0/defuss-dbsonl"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="audio" data-keywords="libertas music 1 pcm sample workstation keyboard instrument synthesizer music sampler wasm" id="defuss-music-workstation">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-KeyboardMusic"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://music-workstation.defuss.org/">defuss-music-workstation</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-music-workstation" href="https://www.npmjs.com/package/defuss-music-workstation" aria-label="defuss-music-workstation on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Play the LM-1 sample-based workstation with 16 oscillators, layered programs, and an eight-track song player.</p>
+        <span class="badge tag" data-variant="secondary">Audio</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-music-workstation Website" href="https://music-workstation.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-music-workstation on GitHub" href="https://github.com/kyr0/defuss-music-workstation"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="server hosting http static files socket routes" id="defuss-serve">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Server"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-serve#readme">defuss-serve</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-serve" href="https://www.npmjs.com/package/defuss-serve" aria-label="defuss-serve on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Serve a frontend, media files, and API endpoints from one HTTP server in Bun or Node.js.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-serve README" href="https://github.com/kyr0/defuss-serve#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-serve on GitHub" href="https://github.com/kyr0/defuss-serve"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="frontend" data-keywords="persistence state management localstorage sessionstorage selectors computed reactive" id="defuss-store">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Layers2"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://store.defuss.org/">defuss-store</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-store" href="https://www.npmjs.com/package/defuss-store" aria-label="defuss-store on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Keep observable state across reloads with validated storage, schema migrations, and cross-tab sync.</p>
+        <span class="badge tag" data-variant="secondary">Frontend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-store Website" href="https://store.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-store on GitHub" href="https://github.com/kyr0/defuss-store"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="serialize serialization deserialization stringify maps sets dates bigints circular data format" id="defuss-dson">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Braces"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://dson.defuss.org/">defuss-dson</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-dson" href="https://www.npmjs.com/package/defuss-dson" aria-label="defuss-dson on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Round-trip JavaScript values through JSON while preserving types, shared references, and cycles.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-dson Website" href="https://dson.defuss.org/"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Globe"/></svg>Website</a>
+          <a class="repo" aria-label="defuss-dson on GitHub" href="https://github.com/kyr0/defuss-dson"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="agents api storage infrastructure persistence tenant metrics hosting backend service applications multi app data isolation RPC MCP file streams health checks" id="defuss-backplane">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ServerCog"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-backplane#readme">defuss-backplane</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-backplane" href="https://www.npmjs.com/package/defuss-backplane" aria-label="defuss-backplane on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">A single abstraction implements all backend services and manages multiple end-user apps and their data.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-backplane README" href="https://github.com/kyr0/defuss-backplane#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-backplane on GitHub" href="https://github.com/kyr0/defuss-backplane"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="authentication identity login security password email recovery users JWT Ed25519 HTTP access tokens multi tenant" id="defuss-auth">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-KeyRound"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-auth#readme">defuss-auth</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-auth" href="https://www.npmjs.com/package/defuss-auth" aria-label="defuss-auth on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Manage sign-ins, sessions, API keys, and service accounts per tenant in Node.js, Bun, and browsers.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-auth README" href="https://github.com/kyr0/defuss-auth#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-auth on GitHub" href="https://github.com/kyr0/defuss-auth"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="backend" data-keywords="background workers queues jobs task schedules leases deadlines automation" id="defuss-scheduler">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-CalendarClock"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-scheduler#readme">defuss-scheduler</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-scheduler" href="https://www.npmjs.com/package/defuss-scheduler" aria-label="defuss-scheduler on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Schedule durable cron jobs and one-off tasks for workers in Node.js, Bun, or the browser.</p>
+        <span class="badge tag" data-variant="secondary">Backend</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-scheduler README" href="https://github.com/kyr0/defuss-scheduler#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-scheduler on GitHub" href="https://github.com/kyr0/defuss-scheduler"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="logging console observability storage rotation log archive typescript" id="defuss-logs">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-ScrollText"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-logs#readme">defuss-logs</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-logs" href="https://www.npmjs.com/package/defuss-logs" aria-label="defuss-logs on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Write, scan, and rotate structured logs with typed records and Brotli-compressed archives.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-logs README" href="https://github.com/kyr0/defuss-logs#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-logs on GitHub" href="https://github.com/kyr0/defuss-logs"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="data" data-keywords="virtual filesystem files volumes directories opfs node.js bun storage" id="defuss-vfs">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-FolderTree"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-vfs#readme">defuss-vfs</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-vfs" href="https://www.npmjs.com/package/defuss-vfs" aria-label="defuss-vfs on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Mount a persistent POSIX file system in JavaScript using local disk or browser storage.</p>
+        <span class="badge tag" data-variant="secondary">Data</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-vfs README" href="https://github.com/kyr0/defuss-vfs#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-vfs on GitHub" href="https://github.com/kyr0/defuss-vfs"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      <li class="card project" data-group="tools" data-keywords="observability opentelemetry monitoring server telemetry instrumentation diagnostics" id="defuss-o11y">
+        <div class="tile"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-Activity"/></svg></div>
+        <div class="project-heading">
+          <h3 class="card-title"><a class="title-link" href="https://github.com/kyr0/defuss-o11y#readme">defuss-o11y</a></h3>
+          <a class="badge package-badge" data-variant="outline" data-package="defuss-o11y" href="https://www.npmjs.com/package/defuss-o11y" aria-label="defuss-o11y on npm"><img src="assets/npm.svg" alt="npm" width="31" height="10"><span class="version">Package</span></a>
+        </div>
+        <p class="card-description">Add health probes to Node.js or Bun apps and export metrics in Prometheus or OTLP format.</p>
+        <span class="badge tag" data-variant="secondary">Dev Tools</span>
+        <div class="card-footer actions">
+          <a class="primary" aria-label="defuss-o11y README" href="https://github.com/kyr0/defuss-o11y#readme"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-BookOpen"/></svg>README</a>
+          <a class="repo" aria-label="defuss-o11y on GitHub" href="https://github.com/kyr0/defuss-o11y"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg>GitHub</a>
+        </div>
+      </li>
+      </ul>
+      <div class="empty" hidden>
+        <svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-SearchX"/></svg>
+        <h3>No matching projects</h3>
+        <p>Try a different search or category.</p>
+        <button type="button" class="btn" data-variant="default" id="reset-empty">Show all projects</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <div class="credit"><a class="brand" href="./index.html" aria-label="defuss home"><img src="assets/mark.svg" width="38" height="38" alt="">defuss</a><span>by <a href="https://github.com/kyr0">Aron Homberg</a></span></div>
+      <nav aria-label="Footer"><a href="projects.json">JSON</a><a href="llms.txt">llms.txt</a><a href="#top">Back to top</a></nav>
+    </div>
+  </footer>
+  <dialog class="dialog" id="about-dialog" aria-labelledby="about-title">
+    <article class="dialog-content">
+      <form method="dialog"><button class="btn square" data-variant="outline" data-size="icon" aria-label="Close" autofocus><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-X"/></svg></button></form>
+      <img src="assets/defuss.webp" alt="" width="68" height="68" loading="lazy">
+      <h2 class="dialog-title" id="about-title">About defuss</h2>
+      <p>defuss is a family of open-source projects by <a href="https://github.com/kyr0">Aron Homberg</a>. It consists of full-stack webdev libraries, developer tools, custom AI models and browser-based inference and web audio libraries.</p>
+      <p>The projects work together. For example, <a href="https://search.defuss.org/">defuss-search</a> combines exact matches from <a href="https://lexicalsearch.defuss.org/">lexicalsearch</a> with semantic results from <a href="https://vectorsearch.defuss.org/">vectorsearch</a>.</p>
+      <p>Browse 37 projects here. Each entry links to its website or README and its source code. The npm badges show the latest published versions.</p>
+      <a href="https://github.com/kyr0/defuss" class="github-main" aria-label="defuss on GitHub"><svg aria-hidden="true" focusable="false" class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><use href="#i-GitHub"/></svg><span>GitHub</span></a>
+    </article>
+  </dialog>
+</body>
+</html>

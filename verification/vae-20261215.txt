@@ -1,0 +1,21 @@
+VERIFIED[verifier.config]=true BC CONFIG/RULES valid
+VERIFIED[docs.pages]=true BC README.md + ARCH.md present
+VERIFIED[prose]=true BC pages=4
+VERIFIED[layout]=true BC Makefile verbs + ignores present
+VERIFIED[gitignore]=true BC build output, caches and package folders ignored
+VERIFIED[wiring]=true BC verify→coverage,e2e,lint,test
+VERIFIED[toolchain]=true BC no npm/yarn/pnpm/poetry/pipenv/pdm/pip lockfile introduced
+VERIFIED[env.example]=true BC every read|set env var is declared
+VERIFIED[package]=true BC package.json defaults present
+VERIFIED[tests.exist]=true BC count=3; sample=['tests/directory.test.ts', 'tests/catalog.test.ts', 'tests/search.test.ts']
+VERIFIED[lint]=true BC exit=0; $ tsc --noEmit -p tsconfig.json
+VERIFIED[tests.unit]=true BC exit=0; Ran 17 tests across 3 files. [2.29s]
+VERIFIED[tests.e2e.1]=true BC exit=0; {"time":"2026-12-15T07:32:58.132Z","mode":"file","chromium":"158.0.8127.0","projects":36,"categories":6,"gridAndListWidths":[320,390,565,768,1025,1152,1440,1600],"checks":["static HTML","keyboard","se
+VERIFIED[tests.e2e.evidence]=true BC changed=['output/e2e.json']
+VERIFIED[coverage]=true BC coverage=96.92% via All files table, % Lines
+VERIFIED[hygiene.probes]=true BC glob='*' files=36
+VERIFIED[tests.no-mocks]=true BC glob='*' files=36
+PROVEN: verifier.config, docs.pages, prose, layout, gitignore, wiring, toolchain, env.example, package, tests.exist, lint, tests.unit, tests.e2e.1, tests.e2e.evidence, coverage, hygiene.probes, tests.no-mocks
+REMAINS: ∅
+AGENT_CMD: ∅
+VERIFIED[verifier.overall]=true

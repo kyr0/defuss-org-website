@@ -1,0 +1,349 @@
+{
+  "checked": "2026-12-15",
+  "entries": [
+    {
+      "slug": "audio-processors",
+      "host": "audio-processors.defuss.org",
+      "repository": "kyr0/defuss-audio-processors",
+      "githubPages": true,
+      "docsCNAME": "audio-processors.defuss.org",
+      "source": "https://github.com/kyr0/defuss-audio-processors/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "auth",
+      "host": "auth.defuss.org",
+      "repository": "kyr0/defuss-auth",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-auth/blob/main/README.md",
+      "status": "readme",
+      "checked": "2026-12-16"
+    },
+    {
+      "slug": "backplane",
+      "host": "backplane.defuss.org",
+      "repository": "kyr0/defuss-backplane",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-backplane/blob/main/README.md",
+      "status": "readme",
+      "checked": "2026-12-16"
+    },
+    {
+      "slug": "brotli",
+      "host": "brotli.defuss.org",
+      "repository": "kyr0/defuss-brotli",
+      "githubPages": true,
+      "docsCNAME": "brotli.defuss.org",
+      "source": "https://github.com/kyr0/defuss-brotli/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "container",
+      "host": "container.defuss.org",
+      "repository": "kyr0/defuss-container",
+      "githubPages": true,
+      "docsCNAME": "container.defuss.org",
+      "source": "https://github.com/kyr0/defuss-container/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "dataview",
+      "host": "dataview.defuss.org",
+      "repository": "kyr0/defuss-dataview",
+      "githubPages": true,
+      "docsCNAME": "dataview.defuss.org",
+      "source": "https://github.com/kyr0/defuss-dataview/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "db",
+      "host": "db.defuss.org",
+      "repository": "kyr0/defuss-db",
+      "githubPages": true,
+      "docsCNAME": "db.defuss.org",
+      "source": "https://github.com/kyr0/defuss-db/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "dbsonl",
+      "host": "dbsonl.defuss.org",
+      "repository": "kyr0/defuss-dbsonl",
+      "githubPages": true,
+      "docsCNAME": "dbsonl.defuss.org",
+      "source": "https://github.com/kyr0/defuss-dbsonl/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "decide",
+      "host": "decide.defuss.org",
+      "repository": "kyr0/defuss-decide",
+      "githubPages": true,
+      "docsCNAME": "decide.defuss.org",
+      "source": "https://github.com/kyr0/defuss-decide/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "dom-router",
+      "host": "dom-router.defuss.org",
+      "repository": "kyr0/defuss-dom-router",
+      "githubPages": true,
+      "docsCNAME": "dom-router.defuss.org",
+      "source": "https://github.com/kyr0/defuss-dom-router/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "drum-machine",
+      "host": "drum-machine.defuss.org",
+      "repository": "kyr0/defuss-drum-machine",
+      "githubPages": true,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-drum-machine/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "dson",
+      "host": "dson.defuss.org",
+      "repository": "kyr0/defuss-dson",
+      "githubPages": true,
+      "docsCNAME": "dson.defuss.org",
+      "source": "https://github.com/kyr0/defuss-dson/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "graph",
+      "host": "graph.defuss.org",
+      "repository": "kyr0/defuss-graph",
+      "githubPages": true,
+      "docsCNAME": "graph.defuss.org",
+      "source": "https://github.com/kyr0/defuss-graph/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "i18n",
+      "host": "i18n.defuss.org",
+      "repository": "kyr0/defuss-i18n",
+      "githubPages": true,
+      "docsCNAME": "i18n.defuss.org",
+      "source": "https://github.com/kyr0/defuss-i18n/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "lexicalsearch",
+      "host": "lexicalsearch.defuss.org",
+      "repository": "kyr0/defuss-lexicalsearch",
+      "githubPages": true,
+      "docsCNAME": "lexicalsearch.defuss.org",
+      "source": "https://github.com/kyr0/defuss-lexicalsearch/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "lid",
+      "host": "lid.defuss.org",
+      "repository": "kyr0/defuss-lid",
+      "githubPages": true,
+      "docsCNAME": "lid.defuss.org",
+      "source": "https://github.com/kyr0/defuss-lid/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "logs",
+      "host": "logs.defuss.org",
+      "repository": "kyr0/defuss-logs",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-logs/blob/main/README.md",
+      "status": "readme"
+    },
+    {
+      "slug": "mcp",
+      "host": "mcp.defuss.org",
+      "repository": "kyr0/defuss-mcp",
+      "githubPages": true,
+      "docsCNAME": "mcp.defuss.org",
+      "source": "https://github.com/kyr0/defuss-mcp/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "midi-synth",
+      "host": "midi-synth.defuss.org",
+      "repository": "kyr0/defuss-midi-synth",
+      "githubPages": true,
+      "docsCNAME": "midi-synth.defuss.org",
+      "source": "https://github.com/kyr0/defuss-midi-synth/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "morph",
+      "host": "morph.defuss.org",
+      "repository": "kyr0/defuss-morph",
+      "githubPages": true,
+      "docsCNAME": "morph.defuss.org",
+      "source": "https://github.com/kyr0/defuss-morph/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "multicore",
+      "host": "multicore.defuss.org",
+      "repository": "kyr0/defuss-multicore",
+      "githubPages": true,
+      "docsCNAME": "multicore.defuss.org",
+      "source": "https://github.com/kyr0/defuss-multicore/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "music-workstation",
+      "host": "music-workstation.defuss.org",
+      "repository": "kyr0/defuss-music-workstation",
+      "githubPages": true,
+      "docsCNAME": "music-workstation.defuss.org",
+      "source": "https://github.com/kyr0/defuss-music-workstation/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "o11y",
+      "host": "o11y.defuss.org",
+      "repository": "kyr0/defuss-o11y",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-o11y/blob/main/README.md",
+      "status": "readme"
+    },
+    {
+      "slug": "persistence",
+      "host": "persistence.defuss.org",
+      "repository": "kyr0/defuss-persistence",
+      "githubPages": null,
+      "docsCNAME": null,
+      "source": null,
+      "status": "unresolved"
+    },
+    {
+      "slug": "query",
+      "host": "query.defuss.org",
+      "repository": "kyr0/defuss-query",
+      "githubPages": true,
+      "docsCNAME": "query.defuss.org",
+      "source": "https://github.com/kyr0/defuss-query/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "rpc",
+      "host": "rpc.defuss.org",
+      "repository": "kyr0/defuss-rpc",
+      "githubPages": true,
+      "docsCNAME": "rpc.defuss.org",
+      "source": "https://github.com/kyr0/defuss-rpc/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "scheduler",
+      "host": "scheduler.defuss.org",
+      "repository": "kyr0/defuss-scheduler",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-scheduler/blob/main/README.md",
+      "status": "readme"
+    },
+    {
+      "slug": "search",
+      "host": "search.defuss.org",
+      "repository": "kyr0/defuss-search",
+      "githubPages": true,
+      "docsCNAME": "search.defuss.org",
+      "source": "https://github.com/kyr0/defuss-search/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "serve",
+      "host": "serve.defuss.org",
+      "repository": "kyr0/defuss-serve",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-serve/blob/main/README.md",
+      "status": "readme"
+    },
+    {
+      "slug": "shadcn",
+      "host": "shadcn.defuss.org",
+      "repository": "kyr0/defuss-shadcn",
+      "githubPages": true,
+      "docsCNAME": "shadcn.defuss.org",
+      "source": "https://github.com/kyr0/defuss-shadcn/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "storage",
+      "host": "storage.defuss.org",
+      "repository": "kyr0/defuss-storage",
+      "githubPages": true,
+      "docsCNAME": "storage.defuss.org",
+      "source": "https://github.com/kyr0/defuss-storage/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "store",
+      "host": "store.defuss.org",
+      "repository": "kyr0/defuss-store",
+      "githubPages": true,
+      "docsCNAME": "store.defuss.org",
+      "source": "https://github.com/kyr0/defuss-store/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "tauri",
+      "host": "tauri.defuss.org",
+      "repository": "kyr0/defuss-tauri",
+      "githubPages": true,
+      "docsCNAME": "tauri.defuss.org",
+      "source": "https://github.com/kyr0/defuss-tauri/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "vae",
+      "host": "vae.defuss.org",
+      "repository": "kyr0/defuss-vae",
+      "githubPages": true,
+      "docsCNAME": "vae.defuss.org",
+      "source": "https://github.com/kyr0/defuss-vae/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "va-synth",
+      "host": "va-synth.defuss.org",
+      "repository": "kyr0/defuss-va-synth",
+      "githubPages": true,
+      "docsCNAME": "va-synth.defuss.org",
+      "source": "https://github.com/kyr0/defuss-va-synth/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "vectorsearch",
+      "host": "vectorsearch.defuss.org",
+      "repository": "kyr0/defuss-vectorsearch",
+      "githubPages": true,
+      "docsCNAME": "vectorsearch.defuss.org",
+      "source": "https://github.com/kyr0/defuss-vectorsearch/blob/main/docs/index.html",
+      "status": "site"
+    },
+    {
+      "slug": "vfs",
+      "host": "vfs.defuss.org",
+      "repository": "kyr0/defuss-vfs",
+      "githubPages": false,
+      "docsCNAME": null,
+      "source": "https://github.com/kyr0/defuss-vfs/blob/main/README.md",
+      "status": "readme"
+    },
+    {
+      "slug": "webrtc",
+      "host": "webrtc.defuss.org",
+      "repository": "kyr0/defuss-webrtc",
+      "githubPages": true,
+      "docsCNAME": "webrtc.defuss.org",
+      "source": "https://github.com/kyr0/defuss-webrtc/blob/main/docs/index.html",
+      "status": "site"
+    }
+  ]
+}

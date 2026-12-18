@@ -1,0 +1,34 @@
+{
+  "time": "2026-12-16T01:38:13.913Z",
+  "mode": "file",
+  "chromium": "158.0.8127.0",
+  "projects": 37,
+  "categories": 6,
+  "gridAndListWidths": [
+    320,
+    390,
+    565,
+    768,
+    1025,
+    1152,
+    1440,
+    1600
+  ],
+  "checks": [
+    "static HTML",
+    "offline npm links",
+    "source badges",
+    "badge pointer targets",
+    "Auth README",
+    "keyboard",
+    "search",
+    "filters",
+    "theme",
+    "view",
+    "dialog",
+    "anchors",
+    "deep links",
+    "local file"
+  ],
+  "failures": []
+}

@@ -1,0 +1,60 @@
+# defuss ecosystem
+
+> Open-source libraries and tools for the web, from UI components and databases to AI and audio.
+
+[Project catalog](https://defuss.org/projects.json)
+
+## Frontend
+
+- [defuss-shadcn](https://shadcn.defuss.org/) — Themeable UI components built with semantic HTML, modern CSS, and vanilla JavaScript. [GitHub](https://github.com/kyr0/defuss-shadcn) [npm](https://www.npmjs.com/package/defuss-shadcn)
+- [defuss-morph](https://morph.defuss.org/) — Patch the live DOM from HTML or JSX while preserving focus, text input, and event listeners. [GitHub](https://github.com/kyr0/defuss-morph) [npm](https://www.npmjs.com/package/defuss-morph)
+- [defuss-query](https://query.defuss.org/) — Select DOM elements with CSS and update them with a jQuery-style API powered by defuss-morph. [GitHub](https://github.com/kyr0/defuss-query) [npm](https://www.npmjs.com/package/defuss-query)
+- [defuss-dom-router](https://dom-router.defuss.org/) — Coordinate browser navigation with async guards and history controls that work with any renderer. [GitHub](https://github.com/kyr0/defuss-dom-router) [npm](https://www.npmjs.com/package/defuss-dom-router)
+- [defuss-i18n](https://i18n.defuss.org/) — Translate a page using HTML templates while keeping input, focus, and open dialogs in place. [GitHub](https://github.com/kyr0/defuss-i18n) [npm](https://www.npmjs.com/package/defuss-i18n)
+- [defuss-store](https://store.defuss.org/) — Keep observable state across reloads with validated storage, schema migrations, and cross-tab sync. [GitHub](https://github.com/kyr0/defuss-store) [npm](https://www.npmjs.com/package/defuss-store)
+
+## Backend
+
+- [defuss-rpc](https://rpc.defuss.org/) — Call server functions from a typed client over Fetch. Stream results and keep JavaScript types intact. [GitHub](https://github.com/kyr0/defuss-rpc) [npm](https://www.npmjs.com/package/defuss-rpc)
+- [defuss-mcp](https://mcp.defuss.org/) — Expose TypeScript functions as Model Context Protocol tools over stdio, Express, or Fetch. [GitHub](https://github.com/kyr0/defuss-mcp) [npm](https://www.npmjs.com/package/defuss-mcp)
+- [defuss-container](https://container.defuss.org/) — Build a Bun app from a Git commit and run it in its own Linux microVM on your machine. [GitHub](https://github.com/kyr0/defuss-container)
+- [defuss-webrtc](https://webrtc.defuss.org/) — Connect browsers over WebRTC data channels and merge offline edits with a shared CRDT document. [GitHub](https://github.com/kyr0/defuss-webrtc) [npm](https://www.npmjs.com/package/defuss-webrtc)
+- [defuss-serve](https://github.com/kyr0/defuss-serve#readme) — Serve a frontend, media files, and API endpoints from one HTTP server in Bun or Node.js. [GitHub](https://github.com/kyr0/defuss-serve) [npm](https://www.npmjs.com/package/defuss-serve)
+- [defuss-backplane](https://github.com/kyr0/defuss-backplane#readme) — A single abstraction implements all backend services and manages multiple end-user apps and their data. [GitHub](https://github.com/kyr0/defuss-backplane) [npm](https://www.npmjs.com/package/defuss-backplane)
+- [defuss-auth](https://github.com/kyr0/defuss-auth#readme) — Manage sign-ins, sessions, API keys, and service accounts per tenant in Node.js, Bun, and browsers. [GitHub](https://github.com/kyr0/defuss-auth) [npm](https://www.npmjs.com/package/defuss-auth)
+- [defuss-scheduler](https://github.com/kyr0/defuss-scheduler#readme) — Schedule durable cron jobs and one-off tasks for workers in Node.js, Bun, or the browser. [GitHub](https://github.com/kyr0/defuss-scheduler) [npm](https://www.npmjs.com/package/defuss-scheduler)
+
+## Data
+
+- [defuss-db](https://db.defuss.org/) — An embedded document database with transactions and snapshots in the browser, Node.js, and Bun. [GitHub](https://github.com/kyr0/defuss-db) [npm](https://www.npmjs.com/package/defuss-db)
+- [defuss-graph](https://graph.defuss.org/) — Store typed graphs in defuss-db and explore them with bounded traversal and hybrid retrieval. [GitHub](https://github.com/kyr0/defuss-graph)
+- [defuss-storage](https://storage.defuss.org/) — Read, write, and stream large files through one API for native disks, browser OPFS, and memory. [GitHub](https://github.com/kyr0/defuss-storage) [npm](https://www.npmjs.com/package/defuss-storage)
+- [defuss-dataview](https://dataview.defuss.org/) — Filter, sort, and paginate tables or trees with one JSON descriptor in a page, worker, or server. [GitHub](https://github.com/kyr0/defuss-dataview) [npm](https://www.npmjs.com/package/defuss-dataview)
+- [defuss-dbsonl](https://dbsonl.defuss.org/) — Store typed JavaScript values with atomic batches, serializable transactions, and snapshot reads. [GitHub](https://github.com/kyr0/defuss-dbsonl) [npm](https://www.npmjs.com/package/defuss-dbsonl)
+- [defuss-dson](https://dson.defuss.org/) — Round-trip JavaScript values through JSON while preserving types, shared references, and cycles. [GitHub](https://github.com/kyr0/defuss-dson) [npm](https://www.npmjs.com/package/defuss-dson)
+- [defuss-vfs](https://github.com/kyr0/defuss-vfs#readme) — Mount a persistent POSIX file system in JavaScript using local disk or browser storage. [GitHub](https://github.com/kyr0/defuss-vfs) [npm](https://www.npmjs.com/package/defuss-vfs)
+
+## AI & Search
+
+- [defuss-vectorsearch](https://vectorsearch.defuss.org/) — Local semantic search with Winzling text embeddings and a compact 4-bit TurboQuant index. [GitHub](https://github.com/kyr0/defuss-vectorsearch) [npm](https://www.npmjs.com/package/defuss-vectorsearch)
+- [defuss-search](https://search.defuss.org/) — Combine lexical and vector search in one ranking that explains why each document matched. [GitHub](https://github.com/kyr0/defuss-search) [npm](https://www.npmjs.com/package/defuss-search)
+- [defuss-lexicalsearch](https://lexicalsearch.defuss.org/) — Rank words, phrases, and symbols with BM25. Find exact matches, prefixes, and typos as you type. [GitHub](https://github.com/kyr0/defuss-lexicalsearch) [npm](https://www.npmjs.com/package/defuss-lexicalsearch)
+- [defuss-decide](https://decide.defuss.org/) — Run typed decisions on text and images locally, from multiple-choice answers to entity extraction. [GitHub](https://github.com/kyr0/defuss-decide)
+- [defuss-lid](https://lid.defuss.org/) — Identify the language of short texts with compact fastText and CLD3 models that run locally. [GitHub](https://github.com/kyr0/defuss-lid) [npm](https://www.npmjs.com/package/defuss-lid)
+
+## Audio
+
+- [defuss-audio-processors](https://audio-processors.defuss.org/) — Run WebAssembly effects and filters live in an AudioWorklet or render a recording to WAV offline. [GitHub](https://github.com/kyr0/defuss-audio-processors) [npm](https://www.npmjs.com/package/defuss-audio-processors)
+- [defuss-drum-machine](https://drum-machine.defuss.org/) — Play the DM-808 and DM-909 in WebAssembly. Sequence 16 steps or tap a 909 beat into the microphone. [GitHub](https://github.com/kyr0/defuss-drum-machine) [npm](https://www.npmjs.com/package/defuss-drum-machine)
+- [defuss-va-synth](https://va-synth.defuss.org/) — Play virtual analog synthesizers in your browser with Web MIDI, presets, and offline WAV export. [GitHub](https://github.com/kyr0/defuss-va-synth) [npm](https://www.npmjs.com/package/defuss-va-synth)
+- [defuss-midi-synth](https://midi-synth.defuss.org/) — Play General MIDI files with SoundFont samples or emulated OPL3 FM synthesis in WebAssembly. [GitHub](https://github.com/kyr0/defuss-midi-synth) [npm](https://www.npmjs.com/package/defuss-midi-synth)
+- [defuss-music-workstation](https://music-workstation.defuss.org/) — Play the LM-1 sample-based workstation with 16 oscillators, layered programs, and an eight-track song player. [GitHub](https://github.com/kyr0/defuss-music-workstation) [npm](https://www.npmjs.com/package/defuss-music-workstation)
+
+## Dev Tools
+
+- [defuss-vae](https://vae.defuss.org/) — Turn engineering standards into automated checks that give coding agents a concrete next task. [GitHub](https://github.com/kyr0/defuss-vae)
+- [defuss-multicore](https://multicore.defuss.org/) — Run pure functions in parallel using Web Workers in the browser or worker threads in Node.js. [GitHub](https://github.com/kyr0/defuss-multicore) [npm](https://www.npmjs.com/package/defuss-multicore)
+- [defuss-tauri](https://tauri.defuss.org/) — Package a URL or a built web app as a native desktop or mobile app with a small Rust host. [GitHub](https://github.com/kyr0/defuss-tauri) [npm](https://www.npmjs.com/package/defuss-tauri)
+- [defuss-brotli](https://brotli.defuss.org/) — Compress and decompress Brotli data in browsers, Node.js, and Bun, with a multicore CLI. [GitHub](https://github.com/kyr0/defuss-brotli) [npm](https://www.npmjs.com/package/defuss-brotli)
+- [defuss-logs](https://github.com/kyr0/defuss-logs#readme) — Write, scan, and rotate structured logs with typed records and Brotli-compressed archives. [GitHub](https://github.com/kyr0/defuss-logs) [npm](https://www.npmjs.com/package/defuss-logs)
+- [defuss-o11y](https://github.com/kyr0/defuss-o11y#readme) — Add health probes to Node.js or Bun apps and export metrics in Prometheus or OTLP format. [GitHub](https://github.com/kyr0/defuss-o11y) [npm](https://www.npmjs.com/package/defuss-o11y)

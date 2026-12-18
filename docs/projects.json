@@ -1,0 +1,335 @@
+[
+  {
+    "name": "defuss-shadcn",
+    "category": "Frontend",
+    "description": "Themeable UI components built with semantic HTML, modern CSS, and vanilla JavaScript.",
+    "npm": "https://www.npmjs.com/package/defuss-shadcn",
+    "site": "https://shadcn.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-shadcn",
+    "source": "https://github.com/kyr0/defuss-shadcn/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-db",
+    "category": "Data",
+    "description": "An embedded document database with transactions and snapshots in the browser, Node.js, and Bun.",
+    "npm": "https://www.npmjs.com/package/defuss-db",
+    "site": "https://db.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-db",
+    "source": "https://github.com/kyr0/defuss-db/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-vectorsearch",
+    "category": "AI & Search",
+    "description": "Local semantic search with Winzling text embeddings and a compact 4-bit TurboQuant index.",
+    "npm": "https://www.npmjs.com/package/defuss-vectorsearch",
+    "site": "https://vectorsearch.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-vectorsearch",
+    "source": "https://github.com/kyr0/defuss-vectorsearch/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-audio-processors",
+    "category": "Audio",
+    "description": "Run WebAssembly effects and filters live in an AudioWorklet or render a recording to WAV offline.",
+    "npm": "https://www.npmjs.com/package/defuss-audio-processors",
+    "site": "https://audio-processors.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-audio-processors",
+    "source": "https://github.com/kyr0/defuss-audio-processors/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-rpc",
+    "category": "Backend",
+    "description": "Call server functions from a typed client over Fetch. Stream results and keep JavaScript types intact.",
+    "npm": "https://www.npmjs.com/package/defuss-rpc",
+    "site": "https://rpc.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-rpc",
+    "source": "https://github.com/kyr0/defuss-rpc/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-vae",
+    "category": "Dev Tools",
+    "description": "Turn engineering standards into automated checks that give coding agents a concrete next task.",
+    "npm": null,
+    "site": "https://vae.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-vae",
+    "source": "https://github.com/kyr0/defuss-vae/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-morph",
+    "category": "Frontend",
+    "description": "Patch the live DOM from HTML or JSX while preserving focus, text input, and event listeners.",
+    "npm": "https://www.npmjs.com/package/defuss-morph",
+    "site": "https://morph.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-morph",
+    "source": "https://github.com/kyr0/defuss-morph/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-search",
+    "category": "AI & Search",
+    "description": "Combine lexical and vector search in one ranking that explains why each document matched.",
+    "npm": "https://www.npmjs.com/package/defuss-search",
+    "site": "https://search.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-search",
+    "source": "https://github.com/kyr0/defuss-search/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-graph",
+    "category": "Data",
+    "description": "Store typed graphs in defuss-db and explore them with bounded traversal and hybrid retrieval.",
+    "npm": null,
+    "site": "https://graph.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-graph",
+    "source": "https://github.com/kyr0/defuss-graph/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-drum-machine",
+    "category": "Audio",
+    "description": "Play the DM-808 and DM-909 in WebAssembly. Sequence 16 steps or tap a 909 beat into the microphone.",
+    "npm": "https://www.npmjs.com/package/defuss-drum-machine",
+    "site": "https://drum-machine.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-drum-machine",
+    "source": "https://github.com/kyr0/defuss-drum-machine/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-mcp",
+    "category": "Backend",
+    "description": "Expose TypeScript functions as Model Context Protocol tools over stdio, Express, or Fetch.",
+    "npm": "https://www.npmjs.com/package/defuss-mcp",
+    "site": "https://mcp.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-mcp",
+    "source": "https://github.com/kyr0/defuss-mcp/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-multicore",
+    "category": "Dev Tools",
+    "description": "Run pure functions in parallel using Web Workers in the browser or worker threads in Node.js.",
+    "npm": "https://www.npmjs.com/package/defuss-multicore",
+    "site": "https://multicore.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-multicore",
+    "source": "https://github.com/kyr0/defuss-multicore/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-query",
+    "category": "Frontend",
+    "description": "Select DOM elements with CSS and update them with a jQuery-style API powered by defuss-morph.",
+    "npm": "https://www.npmjs.com/package/defuss-query",
+    "site": "https://query.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-query",
+    "source": "https://github.com/kyr0/defuss-query/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-lexicalsearch",
+    "category": "AI & Search",
+    "description": "Rank words, phrases, and symbols with BM25. Find exact matches, prefixes, and typos as you type.",
+    "npm": "https://www.npmjs.com/package/defuss-lexicalsearch",
+    "site": "https://lexicalsearch.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-lexicalsearch",
+    "source": "https://github.com/kyr0/defuss-lexicalsearch/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-storage",
+    "category": "Data",
+    "description": "Read, write, and stream large files through one API for native disks, browser OPFS, and memory.",
+    "npm": "https://www.npmjs.com/package/defuss-storage",
+    "site": "https://storage.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-storage",
+    "source": "https://github.com/kyr0/defuss-storage/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-va-synth",
+    "category": "Audio",
+    "description": "Play virtual analog synthesizers in your browser with Web MIDI, presets, and offline WAV export.",
+    "npm": "https://www.npmjs.com/package/defuss-va-synth",
+    "site": "https://va-synth.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-va-synth",
+    "source": "https://github.com/kyr0/defuss-va-synth/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-container",
+    "category": "Backend",
+    "description": "Build a Bun app from a Git commit and run it in its own Linux microVM on your machine.",
+    "npm": null,
+    "site": "https://container.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-container",
+    "source": "https://github.com/kyr0/defuss-container/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-tauri",
+    "category": "Dev Tools",
+    "description": "Package a URL or a built web app as a native desktop or mobile app with a small Rust host.",
+    "npm": "https://www.npmjs.com/package/defuss-tauri",
+    "site": "https://tauri.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-tauri",
+    "source": "https://github.com/kyr0/defuss-tauri/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-dom-router",
+    "category": "Frontend",
+    "description": "Coordinate browser navigation with async guards and history controls that work with any renderer.",
+    "npm": "https://www.npmjs.com/package/defuss-dom-router",
+    "site": "https://dom-router.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-dom-router",
+    "source": "https://github.com/kyr0/defuss-dom-router/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-decide",
+    "category": "AI & Search",
+    "description": "Run typed decisions on text and images locally, from multiple-choice answers to entity extraction.",
+    "npm": null,
+    "site": "https://decide.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-decide",
+    "source": "https://github.com/kyr0/defuss-decide/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-dataview",
+    "category": "Data",
+    "description": "Filter, sort, and paginate tables or trees with one JSON descriptor in a page, worker, or server.",
+    "npm": "https://www.npmjs.com/package/defuss-dataview",
+    "site": "https://dataview.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-dataview",
+    "source": "https://github.com/kyr0/defuss-dataview/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-midi-synth",
+    "category": "Audio",
+    "description": "Play General MIDI files with SoundFont samples or emulated OPL3 FM synthesis in WebAssembly.",
+    "npm": "https://www.npmjs.com/package/defuss-midi-synth",
+    "site": "https://midi-synth.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-midi-synth",
+    "source": "https://github.com/kyr0/defuss-midi-synth/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-webrtc",
+    "category": "Backend",
+    "description": "Connect browsers over WebRTC data channels and merge offline edits with a shared CRDT document.",
+    "npm": "https://www.npmjs.com/package/defuss-webrtc",
+    "site": "https://webrtc.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-webrtc",
+    "source": "https://github.com/kyr0/defuss-webrtc/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-brotli",
+    "category": "Dev Tools",
+    "description": "Compress and decompress Brotli data in browsers, Node.js, and Bun, with a multicore CLI.",
+    "npm": "https://www.npmjs.com/package/defuss-brotli",
+    "site": "https://brotli.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-brotli",
+    "source": "https://github.com/kyr0/defuss-brotli/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-i18n",
+    "category": "Frontend",
+    "description": "Translate a page using HTML templates while keeping input, focus, and open dialogs in place.",
+    "npm": "https://www.npmjs.com/package/defuss-i18n",
+    "site": "https://i18n.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-i18n",
+    "source": "https://github.com/kyr0/defuss-i18n/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-lid",
+    "category": "AI & Search",
+    "description": "Identify the language of short texts with compact fastText and CLD3 models that run locally.",
+    "npm": "https://www.npmjs.com/package/defuss-lid",
+    "site": "https://lid.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-lid",
+    "source": "https://github.com/kyr0/defuss-lid/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-dbsonl",
+    "category": "Data",
+    "description": "Store typed JavaScript values with atomic batches, serializable transactions, and snapshot reads.",
+    "npm": "https://www.npmjs.com/package/defuss-dbsonl",
+    "site": "https://dbsonl.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-dbsonl",
+    "source": "https://github.com/kyr0/defuss-dbsonl/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-music-workstation",
+    "category": "Audio",
+    "description": "Play the LM-1 sample-based workstation with 16 oscillators, layered programs, and an eight-track song player.",
+    "npm": "https://www.npmjs.com/package/defuss-music-workstation",
+    "site": "https://music-workstation.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-music-workstation",
+    "source": "https://github.com/kyr0/defuss-music-workstation/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-serve",
+    "category": "Backend",
+    "description": "Serve a frontend, media files, and API endpoints from one HTTP server in Bun or Node.js.",
+    "npm": "https://www.npmjs.com/package/defuss-serve",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-serve",
+    "source": "https://github.com/kyr0/defuss-serve/blob/main/README.md"
+  },
+  {
+    "name": "defuss-store",
+    "category": "Frontend",
+    "description": "Keep observable state across reloads with validated storage, schema migrations, and cross-tab sync.",
+    "npm": "https://www.npmjs.com/package/defuss-store",
+    "site": "https://store.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-store",
+    "source": "https://github.com/kyr0/defuss-store/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-dson",
+    "category": "Data",
+    "description": "Round-trip JavaScript values through JSON while preserving types, shared references, and cycles.",
+    "npm": "https://www.npmjs.com/package/defuss-dson",
+    "site": "https://dson.defuss.org/",
+    "repository": "https://github.com/kyr0/defuss-dson",
+    "source": "https://github.com/kyr0/defuss-dson/blob/main/docs/index.html"
+  },
+  {
+    "name": "defuss-backplane",
+    "category": "Backend",
+    "description": "A single abstraction implements all backend services and manages multiple end-user apps and their data.",
+    "npm": "https://www.npmjs.com/package/defuss-backplane",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-backplane",
+    "source": "https://github.com/kyr0/defuss-backplane/blob/main/README.md"
+  },
+  {
+    "name": "defuss-auth",
+    "category": "Backend",
+    "description": "Manage sign-ins, sessions, API keys, and service accounts per tenant in Node.js, Bun, and browsers.",
+    "npm": "https://www.npmjs.com/package/defuss-auth",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-auth",
+    "source": "https://github.com/kyr0/defuss-auth/blob/main/README.md"
+  },
+  {
+    "name": "defuss-scheduler",
+    "category": "Backend",
+    "description": "Schedule durable cron jobs and one-off tasks for workers in Node.js, Bun, or the browser.",
+    "npm": "https://www.npmjs.com/package/defuss-scheduler",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-scheduler",
+    "source": "https://github.com/kyr0/defuss-scheduler/blob/main/README.md"
+  },
+  {
+    "name": "defuss-logs",
+    "category": "Dev Tools",
+    "description": "Write, scan, and rotate structured logs with typed records and Brotli-compressed archives.",
+    "npm": "https://www.npmjs.com/package/defuss-logs",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-logs",
+    "source": "https://github.com/kyr0/defuss-logs/blob/main/README.md"
+  },
+  {
+    "name": "defuss-vfs",
+    "category": "Data",
+    "description": "Mount a persistent POSIX file system in JavaScript using local disk or browser storage.",
+    "npm": "https://www.npmjs.com/package/defuss-vfs",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-vfs",
+    "source": "https://github.com/kyr0/defuss-vfs/blob/main/README.md"
+  },
+  {
+    "name": "defuss-o11y",
+    "category": "Dev Tools",
+    "description": "Add health probes to Node.js or Bun apps and export metrics in Prometheus or OTLP format.",
+    "npm": "https://www.npmjs.com/package/defuss-o11y",
+    "site": null,
+    "repository": "https://github.com/kyr0/defuss-o11y",
+    "source": "https://github.com/kyr0/defuss-o11y/blob/main/README.md"
+  }
+]
