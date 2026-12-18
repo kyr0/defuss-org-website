@@ -91,15 +91,29 @@ try {
     });
   }
   watch(page);
+  const modelRequests: string[] = [];
+  page.on("request", (req) => {
+    const { pathname } = new URL(req.url());
+    if (/\/semantic\.js$|\/assets\/(?:model|runtime)\//.test(pathname))
+      modelRequests.push(pathname);
+  });
   const input = page.getByRole("searchbox");
   const button = (name: string) => page.getByRole("button", { name, exact: true });
   const titles = page.locator(".title-link");
-  const status = async (text: string) => {
+  const status = async (text: string, timeout = 5000) => {
     await page.waitForFunction(
       (value) => document.getElementById("status")?.textContent === value,
       text,
+      { timeout },
     );
   };
+  // Leaving the page during the model download would abort its requests.
+  const modelSettled = () =>
+    page.waitForFunction(
+      () => document.getElementById("finder")?.dataset.loading !== "true",
+      undefined,
+      { timeout: 30_000 },
+    );
   await page.goto(url.href);
   await status(names.length + " projects");
   assert.deepEqual(await titles.allTextContents(), names);
@@ -116,6 +130,22 @@ try {
     packages.map(() => "Package"),
   );
   await checkLayout(page, "grid");
+  assert.equal(modelRequests.length, 0, "The model must not load before the first query");
+  await input.fill("login system");
+  if (fromDisk) await status("0 projects for “login system”");
+  else {
+    await status("1 related project for “login system”", 30_000);
+    assert.deepEqual(await titles.allTextContents(), ["defuss-auth"]);
+    assert.ok(modelRequests.some((path) => path.endsWith("/model_q8.onnx.br")));
+    modelRequests.length = 0;
+    await page.reload();
+    await status("1 related project for “login system”", 30_000);
+    const downloads = modelRequests.filter((path) => path.endsWith(".br"));
+    assert.deepEqual(downloads, [], "A reload must take the model from the browser cache");
+    await input.fill("pizza recipe");
+    await status("0 projects for “pizza recipe”");
+    await page.getByRole("heading", { name: "No matching projects" }).waitFor();
+  }
   for (const slug of ["auth", "backplane", "vae"]) {
     const name = "defuss-" + slug;
     await input.fill(name);
@@ -170,6 +200,7 @@ try {
   if (fromDisk) await page.goto(new URL("index.html?q=midi&category=audio", url).href);
   else await page.reload();
   await status("2 projects in Audio for “midi”");
+  await modelSettled();
   assert.equal(await input.inputValue(), "midi");
   assert.equal(await page.locator("#catalog").getAttribute("data-mode"), "list");
   assert.equal(await page.locator("html").getAttribute("data-theme"), "dark");
@@ -194,8 +225,11 @@ try {
   await page.goto(new URL("index.html?q=defuss-query&category=frontend", url).href);
   await status("1 project in Frontend for “defuss-query”");
   assert.equal(await titles.first().textContent(), "defuss-query");
+  await modelSettled();
   await input.fill("<script>alert(1)</script>");
-  await button("Show all projects").waitFor();
+  await page.waitForFunction(() =>
+    document.getElementById("status")?.textContent?.endsWith("“<script>alert(1)</script>”"),
+  );
   assert.equal(await page.locator("#status script").count(), 0);
   if (!fromDisk)
     for (const route of ["projects.json", "llms.txt"]) {
@@ -226,7 +260,7 @@ try {
       "Auth README",
       "keyboard",
       "search",
-      ...(fromDisk ? [] : ["history", "data exports"]),
+      ...(fromDisk ? [] : ["semantic search", "model cache", "history", "data exports"]),
       "filters",
       "theme",
       "view",

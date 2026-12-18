@@ -47,7 +47,17 @@ try {
   /* Grid is the default. */
 }
 
-const { input, filters, prepare, updateClear } = createDirectory();
+// VERIFIED: the model files are checked with crypto.subtle, which needs a secure context, and
+// a page opened from disk cannot fetch them.
+// With data saving on, the page stays with word search.
+const { connection } = navigator as { connection?: { saveData?: boolean } };
+const semantic = location.protocol !== "file:" && window.isSecureContext && !connection?.saveData;
+const { input, filters, prepare, updateClear } = createDirectory(
+  semantic ? async (texts) => (await import("./semantic.js")).loadMeaning(texts) : undefined,
+  () => {
+    if (input.value.trim()) pending = navigation.refresh();
+  },
+);
 const navigation = createNavigation(prepare);
 let pending = navigation.ready;
 function search(reset = false) {

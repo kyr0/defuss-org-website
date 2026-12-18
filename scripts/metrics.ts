@@ -27,6 +27,7 @@ if (Bun.argv.includes("--bench")) {
     "index.html",
     "style.css",
     "directory.js",
+    "semantic.js",
     "assets/inter-latin.woff2",
     "assets/mark.svg",
   ];

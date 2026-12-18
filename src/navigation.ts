@@ -43,5 +43,13 @@ export function createNavigation(prepare: Prepare) {
     if (!router) return renderFile();
     return router.navigate(filterUrl(location.href, state), { replace });
   }
-  return { ready, navigate };
+  // VERIFIED: the router skips a navigation to the current URL and state. A new state value
+  // makes it run the query again, in order with any navigation the visitor starts meanwhile.
+  // The value must differ per call, because the browser keeps history state across a reload.
+  function refresh() {
+    if (!router) return renderFile();
+    const href = filterUrl(location.href, state);
+    return router.navigate(href, { replace: true, state: { refreshed: Date.now() } });
+  }
+  return { ready, navigate, refresh };
 }

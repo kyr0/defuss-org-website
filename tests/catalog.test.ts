@@ -134,7 +134,7 @@ test("The link audit accepts HTML only from the expected origin", () => {
   assert.ok(!isExpectedPage(url, "http://search.defuss.org/", 200, "text/html"));
 });
 
-test("The Pages build ships the six shadcn components and has no external script imports", () => {
+test("The Pages build ships the six shadcn components and loads model code on demand only", () => {
   const style = read("docs/style.css");
   for (const component of ["button", "card", "dialog", "input", "kbd", "badge"]) {
     assert.ok(style.includes("/* defuss-shadcn / " + component + " */"));
@@ -142,6 +142,10 @@ test("The Pages build ships the six shadcn components and has no external script
   for (const name of ["btn", "card", "dialog", "kbd", "badge", "input"]) {
     assert.ok(html.includes('class="' + name + '"') || html.includes('class="' + name + " "));
   }
-  assert.doesNotMatch(read("docs/directory.js"), /\bimport\s*\(|onnxruntime|turboquant\.js/);
-  assert.equal(read("docs/assets/defuss-LICENSES.txt").match(/^defuss-[\w-]+ \d/gm)?.length, 6);
+  const page = read("docs/directory.js");
+  assert.deepEqual(page.match(/\bimport\s*\([^)]*\)/g), ['import("./semantic.js")']);
+  assert.doesNotMatch(page, /onnxruntime|turboquant\.js/);
+  assert.doesNotMatch(html, /semantic\.js/);
+  const licenses = read("docs/assets/defuss-LICENSES.txt");
+  assert.equal(licenses.match(/^defuss-[\w-]+ \d/gm)?.length, 9);
 });

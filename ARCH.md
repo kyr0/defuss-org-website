@@ -6,7 +6,7 @@ The [TypeScript generator](scripts/build.ts) validates the project metadata and 
 
 The [hero illustration](src/illustration.ts) is inline SVG, so it follows the page theme through the custom properties in [style.css](src/style.css). A separate image file could not read those properties and would need one copy per theme. Each of the six tiles around the central stack stands for a category and takes its color from the same `data-group` rule as the cards. The connecting lines use ground-plane coordinates, which keeps them on the isometric grid.
 
-The [bundler](scripts/bundle.ts) uses Bun to compile two browser entries. The inline theme initializer reads the saved preference before paint. The deferred script initializes the directory. A single classic script also runs when the files are opened from disk.
+The [bundler](scripts/bundle.ts) uses Bun to compile three browser entries. The inline theme initializer reads the saved preference before paint. The deferred script initializes the directory. The third entry, `semantic.js`, loads on demand. A single classic script also runs when the files are opened from disk.
 
 ## UI components and behavior
 
@@ -15,13 +15,43 @@ The [bundler](scripts/bundle.ts) uses Bun to compile two browser entries. The in
 | [defuss-shadcn](https://github.com/kyr0/defuss-shadcn) | Card, Badge, Button, Input, Kbd and Dialog. The build includes the six component styles. The directory palette supplies the theme tokens. |
 | [defuss-query](https://github.com/kyr0/defuss-query) | Select elements, register handlers and update accessible text, button state, theme and view. |
 | [defuss-dom-router](https://github.com/kyr0/defuss-dom-router) | Prepare and commit URL changes at the directory root and `index.html`. Category clicks push history. Typing replaces the current entry. |
-| [defuss-search](https://github.com/kyr0/defuss-search) | Rank the static catalog with `createLexicalOnlySearch`. Promote exact names and support final-token prefixes. |
+| [defuss-search](https://github.com/kyr0/defuss-search) | Rank the catalog with `createLexicalSemanticTinySearch`, which fuses word matches with ColBERT. Promote exact names and support final-token prefixes. |
+| [defuss-vectorsearch](https://github.com/kyr0/defuss-vectorsearch) | Download, check, cache and run the small ColBERT model in the browser. |
 | [defuss-lexicalsearch](https://github.com/kyr0/defuss-lexicalsearch) | Store the weighted BM25 fields used by defuss-search. |
 | [defuss-morph](https://github.com/kyr0/defuss-morph) | Reconcile the list by stable project IDs. Cards retained across a filter change keep their DOM identity. |
 
-The browser reads each generated card once. This keeps the initial page, search index and accessible text in sync without another network request. The search candidate limit covers the full catalog. Category filtering happens after ranking so the global count includes other categories. The lexical strategy needs no embeddings or model download. Its package declarations and build graph reference defuss-vectorsearch, which is a development dependency.
+The browser reads each generated card once. This keeps the initial page, search index and accessible text in sync without another network request. The search candidate limit covers the full catalog. Category filtering happens after ranking so the global count includes other categories.
 
 The native dialog uses `showModal()` and a form with `method="dialog"`. Component styles come from defuss-shadcn. Its global script would load a second copy of query and morph, so the app binds the controls directly.
+
+## Search by meaning
+
+Word search requires every word of a query to match. It answers `midi` or `OPFS posix` well and finds nothing for `login system`. ColBERT closes that gap. [semantic.ts](src/semantic.ts) encodes the projects and each query into token vectors, and defuss-search compares them.
+
+```mermaid
+flowchart LR
+    Q["Query"] --> W["Word search (BM25)"]
+    Q --> C["ColBERT, once loaded"]
+    W --> M{"Any word match?"}
+    C --> M
+    M -- "yes" --> L["Word matches, ranked by both"]
+    M -- "no" --> R["Up to six related projects"]
+```
+
+Word matches decide the list when there are any, because projects that only ColBERT suggested next to them were mostly noise. Without a word match the page shows the closest projects and calls them related. If even the best project scores below a floor, as for `pizza recipe`, the result stays empty. The floor cannot reject every unrelated query, because the scores of good and bad queries overlap.
+
+VERIFIED: on 2026-12-18, 34 hand-written queries, mostly paraphrases and some of them German or Spanish, were run through the search. With word search alone, a fitting project reached the top three for 5 of them, with ColBERT for 32. Of ten unrelated queries, five still returned related projects, for example `buy shoes online`. The same 44 queries set the score floor, so these figures are not an independent benchmark.
+
+The first query starts the download, so a visit without a search loads no model code. The page answers with word search until the model is ready, and keeps doing so if the download fails. The search icon pulses in the meantime. Word search also stays alone when the page is opened from disk, when the browser asks to save data and outside a secure context, which the hash check of the model files needs.
+
+| File | Size |
+| --- | --- |
+| ColBERT model with tokenizer, compressed with Brotli | 2.28 MB |
+| ONNX Runtime for the CPU | 14.2 MB, or 3.65 MB if the host applies gzip |
+| `semantic.js` | 295 kB, or 91 kB with gzip |
+| Brotli decoder | 186 kB |
+
+The build copies ONNX Runtime and the decoder from the locked packages. The model files are in [assets/model/](assets/model/) and match the revision pinned in defuss-vectorsearch. The site serves all of them itself. Loading them from a CDN would keep the repository smaller, but it would run third-party code on the page and make the browser tests depend on the network.
 
 ## Package versions
 
@@ -35,11 +65,11 @@ Results stay in memory for the current page. After a search changes the list, th
 
 HTTP navigation prepares each result with the router's abort signal. A local file has no HTTP origin. It uses the same search and commit functions with an AbortController for superseded requests. The static HTML remains useful when scripting is disabled.
 
-The generator validates slugs, categories and destination URLs, and escapes description and keyword text. Only generated cards enter the morph operation. The result announcement uses a plain text setter. Search runs locally. Query terms appear in the address bar and may reach the host on reload or when opening a shared URL. Local storage holds the theme and grid or list preference. The page has no analytics or third-party scripts.
+The generator validates slugs, categories and destination URLs, and escapes description and keyword text. Only generated cards enter the morph operation. The result announcement uses a plain text setter. Search runs locally, including the model. Query terms appear in the address bar and may reach the host on reload or when opening a shared URL. Local storage holds the theme and grid or list preference. The Cache API and IndexedDB hold the model files after the first search. The page has no analytics or third-party scripts.
 
 ## Verification
 
-Run `make verify` before publishing. The browser tests cover each category, both views, eight widths from 320 to 1600 pixels, keyboard controls, persistence, the About dialog, direct URLs and the local build. The browser reports offline during automated tests so the suite can verify links and fallback labels without contacting either registry. The HTTP run additionally checks history traversal and the two data responses. The optional link audit checks status, content type and origin. It does not exercise external applications.
+Run `make verify` before publishing. The browser tests cover each category, both views, eight widths from 320 to 1600 pixels, keyboard controls, persistence, the About dialog, direct URLs and the local build. The browser reports offline during automated tests so the suite can verify links and fallback labels without contacting either registry. The HTTP run additionally checks history traversal, the two data responses and search by meaning with the real model, including a reload from the browser cache. The optional link audit checks status, content type and origin. It does not exercise external applications.
 
 The [CI workflow](.github/workflows/verify.yml) runs the same commands and checks that regenerating the site leaves the committed Pages files unchanged. To roll back, restore the previous source and matching Pages files together.
 
@@ -73,6 +103,7 @@ To refresh an entry, review its current introduction, update the description and
 
 - [Inter](https://github.com/rsms/inter) is a locally hosted Latin subset of the variable font. See [SIL Open Font License](assets/Inter-OFL.txt).
 - The package badges use the [npm wordmark](https://github.com/npm/logos) served from [npm.svg](assets/npm.svg).
+- The search model is [Winzling-reranker](https://huggingface.co/kyr0/winzling-embed-SauerkrautLM-MoEdernColBERT-1.5M-weight-space-programming), based on SauerkrautLM-MoEdernColBERT-1.5M. See [its license](assets/model/LICENSE.txt). It runs on [ONNX Runtime](https://github.com/microsoft/onnxruntime). See [MIT License](assets/ONNX-Runtime-LICENSE.txt).
 - Project icons come from [Lucide](https://lucide.dev/). See [icon licenses](assets/Lucide-LICENSE.txt).
 - The About dialog uses the [defuss mascot](https://github.com/kyr0/defuss-shadcn/blob/main/docs/images/favicon.webp) from defuss-shadcn. The GitHub symbol follows [defuss-db](https://github.com/kyr0/defuss-db/blob/main/docs/index.html). See [project notices](assets/Project-Notices.txt).
 - The layered mark and isometric circuit illustration live in [mark.svg](assets/mark.svg) and [illustration.ts](src/illustration.ts).

@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import { categories, queryLimit } from "../src/catalog.ts";
 import { projects } from "./destinations.ts";
 import symbols from "../src/icons.json";
-import { bundle, componentStyles, notices } from "./bundle.ts";
+import { bundle, bundleSemantic, componentStyles, copyRuntime, notices } from "./bundle.ts";
 import { illustration } from "../src/illustration.ts";
 
 process.chdir(fileURLToPath(new URL("../", import.meta.url)));
@@ -14,9 +14,10 @@ const esc = (s: string) =>
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-const [themeInit, directory] = await Promise.all([
+const [themeInit, directory, semantic] = await Promise.all([
   bundle("src/theme-init.ts"),
   bundle("src/main.ts"),
+  bundleSemantic(),
 ]);
 const icons: Record<string, string> = symbols;
 const profiles = Object.entries(categories);
@@ -182,6 +183,8 @@ out("index.html", html);
 out("assets/defuss-LICENSES.txt", notices());
 out("style.css", componentStyles() + "\n" + read("src/style.css"));
 out("directory.js", directory);
+out("semantic.js", semantic);
+copyRuntime("docs/assets/runtime");
 out(
   "projects.json",
   JSON.stringify(

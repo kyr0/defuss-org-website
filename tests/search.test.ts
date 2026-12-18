@@ -57,6 +57,7 @@ test("BM25 ranking, prefixes, aliases, empty searches and multiple terms", async
     expect((await search(q))[0]).toBe(slug);
   }
   expect(await search("no-such-tool-xyz")).toEqual([]);
+  expect(await search("поиск")).toEqual([]);
   expect(await search("")).toEqual(projects.map((p) => p.slug));
   expect(await search("defuss")).toHaveLength(projects.length);
 });
@@ -92,4 +93,7 @@ test("Filter URLs round-trip, retaining unrelated parameters, path and fragment"
   expect(readFilters("?q=a%0Ab%0Dc").query).toBe("abc");
   expect(resultLabel(state, 1)).toBe("1 project in AI & Search for “vector & search”");
   expect(resultLabel(readFilters(""), 0)).toBe("0 projects");
+  expect(resultLabel(state, 2, true)).toBe(
+    "2 related projects in AI & Search for “vector & search”",
+  );
 });

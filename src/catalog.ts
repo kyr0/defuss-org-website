@@ -40,8 +40,9 @@ export function filterUrl(href: string, { group, query }: Filters): string {
   return url.href;
 }
 
-export function resultLabel({ group, query }: Filters, count: number): string {
+export function resultLabel({ group, query }: Filters, count: number, related = false): string {
   const scope = group === "all" ? "" : " in " + categories[group];
   const term = query.trim() ? " for “" + query.trim() + "”" : "";
-  return count + (count === 1 ? " project" : " projects") + scope + term;
+  const noun = (related ? " related" : "") + (count === 1 ? " project" : " projects");
+  return count + noun + scope + term;
 }

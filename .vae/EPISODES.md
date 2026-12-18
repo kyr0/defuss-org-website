@@ -17,3 +17,9 @@ Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC,
 2026-12-18T14:56:05Z s=c2b4551f FINDING ARCH.md:52 learn=none: prose redundancy and stale wording are not mechanically checkable
 2026-12-18T14:56:05Z s=c2b4551f FINDING ARCH.md:54 learn=none: prose redundancy and stale wording are not mechanically checkable
 2026-12-18T15:26:29Z s=c2b4551f DONE fp=aa6c49f9f907 cov=88.9% paths=docs/index.html,scripts/build.ts
+2026-12-18T15:41:44Z s=c2b4551f DONE fp=00195afd4c86 cov=86.0% paths=ARCH.md,bun.lock,docs/assets/runtime/ort-wasm-simd-threaded.mjs,docs/directory.js(+18)
+2026-12-18T15:41:44Z s=c2b4551f FINDING src/navigation.ts:49 learn=test: scripts/e2e.ts requires the related project after the load and again after a reload
+2026-12-18T15:41:44Z s=c2b4551f FINDING src/search.ts:34 learn=test: tests/semantic.test.ts requires midi-synth and music-workstation for that query
+2026-12-18T15:41:44Z s=c2b4551f FINDING src/search.ts:11 learn=test: tests/search.test.ts requires no word match for a Cyrillic query
+2026-12-18T15:41:44Z s=c2b4551f FINDING src/directory.ts:91 learn=none: wording is visual; the loading heading itself is tested
+2026-12-18T15:41:44Z s=c2b4551f FINDING bun.lock:19 learn=none: the difference depends on the local Bun version; a frozen install accepts both

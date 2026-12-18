@@ -98,6 +98,56 @@ test("Search input stays literal in the live announcement", async () => {
   expect(status.childElementCount).toBe(0);
 });
 
+test("The first query loads the model once, and a failed load keeps word search", async () => {
+  const { document } = browser;
+  const heading = document.querySelector(".empty h3")!;
+  const finder = document.getElementById("finder")!;
+  const outcomes = [];
+  for (const fails of [false, true]) {
+    let finish = () => {};
+    let loads = 0;
+    let updates = 0;
+    const loaded = Promise.withResolvers<void>();
+    const directory = createDirectory(
+      async (texts) => {
+        loads++;
+        expect(texts).toHaveLength(document.querySelectorAll(".project").length);
+        await new Promise<void>((resolve) => (finish = resolve));
+        if (fails) throw new Error("no model");
+        return { retrieve: () => [{ id: "auth", score: 0.9 }] };
+      },
+      () => {
+        updates++;
+        loaded.resolve();
+      },
+    );
+    const show = async (query: string) => {
+      const signal = new AbortController().signal;
+      (await directory.prepare({ group: "all", query }, signal)).commit();
+    };
+    await show("");
+    expect(loads).toBe(0);
+    await show("login system");
+    await show("sign me in");
+    expect(loads).toBe(1);
+    expect(heading.textContent).toBe("Searching by meaning…");
+    expect(finder.getAttribute("data-loading")).toBe("true");
+    finish();
+    await loaded.promise;
+    await show("login system");
+    expect(finder.getAttribute("data-loading")).toBe("false");
+    expect(updates).toBe(1);
+    outcomes.push([document.getElementById("status")!.textContent, heading.textContent]);
+    await show("midi");
+    expect(document.querySelectorAll(".project")).toHaveLength(2);
+    await show("");
+  }
+  expect(outcomes).toEqual([
+    ["1 related project for “login system”", "No matching projects"],
+    ["0 projects for “login system”", "No matching projects"],
+  ]);
+});
+
 test("The TypeScript entry binds theme, view, dialog and keyboard controls", async () => {
   const { document, localStorage } = browser;
   localStorage.setItem("defuss.org.theme", "dark");

@@ -323,6 +323,15 @@ h1 span {
   color: var(--soft);
   stroke-width: 2;
 }
+#finder[data-loading="true"] > .icon {
+  animation: loading 1.2s ease-in-out infinite alternate;
+}
+@keyframes loading {
+  to {
+    color: var(--focus);
+    opacity: 0.45;
+  }
+}
 #query {
   min-width: 0;
   height: 100%;
