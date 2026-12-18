@@ -13,3 +13,6 @@ Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC,
 2026-12-18T14:48:42Z s=c2b4551f FINDING README.md:17 learn=none: scope of a prose claim is not mechanically checkable
 2026-12-18T14:48:42Z s=c2b4551f FINDING ARCH.md:7 learn=none: undefined terms are not mechanically checkable
 2026-12-18T14:48:42Z s=c2b4551f FINDING src/illustration.ts:80 learn=none: paint order is visual; the comment states it at the data
+2026-12-18T14:56:05Z s=c2b4551f DONE fp=0fd22d8fd8e7 cov=88.9% paths=ARCH.md,README.md,verification/browser-file-20261215.json,verification/browser-file-20261216.json
+2026-12-18T14:56:05Z s=c2b4551f FINDING ARCH.md:52 learn=none: prose redundancy and stale wording are not mechanically checkable
+2026-12-18T14:56:05Z s=c2b4551f FINDING ARCH.md:54 learn=none: prose redundancy and stale wording are not mechanically checkable

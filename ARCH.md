@@ -42,3 +42,37 @@ The generator validates slugs, categories and destination URLs, and escapes desc
 Run `make verify` before publishing. The browser tests cover each category, both views, eight widths from 320 to 1600 pixels, keyboard controls, persistence, the About dialog, direct URLs and the local build. The browser reports offline during automated tests so the suite can verify links and fallback labels without contacting either registry. The HTTP run additionally checks history traversal and the two data responses. The optional link audit checks status, content type and origin. It does not exercise external applications.
 
 The [CI workflow](.github/workflows/verify.yml) runs the same commands and checks that regenerating the site leaves the committed Pages files unchanged. To roll back, restore the previous source and matching Pages files together.
+
+## Local development
+
+Run `make setup` once for the pinned tools, the packages and Chromium. `make start` serves the site and prints its URL. `make help` lists all commands, and [.env.example](.env.example) describes the optional settings.
+
+## GitHub Pages
+
+This repository publishes [docs/](docs/). The build reassigns no project subdomain.
+
+1. Commit and push the generated `docs/` folder.
+2. On GitHub, select **Settings**, then **Pages**, then **Deploy from a branch**. Choose the branch containing these files and the **/docs** folder.
+3. Set the Pages custom domain to `defuss.org`. Verify ownership and configure the apex DNS record with the DNS provider. Preserve the existing project hostnames. Enable HTTPS after certificate provisioning.
+
+GitHub documents [the publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) and [apex domain setup](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site#configuring-an-apex-domain). The included CNAME file by itself cannot change DNS or enable hosting.
+
+## Sources and updates
+
+[The inventory](sources.json) records the 37 original hostnames and the Auth repository added on 2026-12-16. It distinguishes sites, repository-only projects, and unresolved mappings. [Project data](src/projects.json) contains the edited summaries, search terms, source URLs, and Git blob IDs. Blob IDs refer to file contents at review time. Links follow the project's main branch.
+
+- 30 repositories had Pages enabled and `docs/index.html`. Summaries condense the hero copy. Where the homepage is itself a playable app, its title, description, visible introduction, and README inform the summary.
+- Seven repositories had Pages disabled. The primary destination for [auth](https://github.com/kyr0/defuss-auth#readme), [backplane](https://github.com/kyr0/defuss-backplane#readme), [logs](https://github.com/kyr0/defuss-logs#readme), [o11y](https://github.com/kyr0/defuss-o11y#readme), [scheduler](https://github.com/kyr0/defuss-scheduler#readme), [serve](https://github.com/kyr0/defuss-serve#readme), and [vfs](https://github.com/kyr0/defuss-vfs#readme) is the README. Each also has a repository link.
+- The supplied `persistence.defuss.org` mapping remains in the inventory. The expected `kyr0/defuss-persistence` repository returned 404 during the review. The domain showed a certificate warning. The directory omits the entry pending a verified source.
+
+The npm registry listed 33 public packages on 2026-12-16. Set `npm` to the published package name in `src/projects.json`. Use `null` for unpublished names, currently `defuss-container`, `defuss-decide`, `defuss-graph` and `defuss-vae`.
+
+To refresh an entry, review its current introduction, update the description and primary source blob ID in `src/projects.json`, then update `sources.json` if publishing status changes. Use `site: null` for a repository-only project. The build derives the README link. For an inventory change also update the inventory checks in `tests/catalog.test.ts` and `scripts/e2e.ts`. Run `make verify` before committing source and generated files.
+
+## Assets
+
+- [Inter](https://github.com/rsms/inter) is a locally hosted Latin subset of the variable font. See [SIL Open Font License](assets/Inter-OFL.txt).
+- The package badges use the [npm wordmark](https://github.com/npm/logos) served from [npm.svg](assets/npm.svg).
+- Project icons come from [Lucide](https://lucide.dev/). See [icon licenses](assets/Lucide-LICENSE.txt).
+- The About dialog uses the [defuss mascot](https://github.com/kyr0/defuss-shadcn/blob/main/docs/images/favicon.webp) from defuss-shadcn. The GitHub symbol follows [defuss-db](https://github.com/kyr0/defuss-db/blob/main/docs/index.html). See [project notices](assets/Project-Notices.txt).
+- The layered mark and isometric circuit illustration live in [mark.svg](assets/mark.svg) and [illustration.ts](src/illustration.ts).
