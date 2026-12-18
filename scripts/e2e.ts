@@ -21,6 +21,9 @@ const names = projects.map((p) => "defuss-" + p.slug);
 const packages = projects.flatMap((p) => (p.npm ? [p.npm] : []));
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
 
+// The model download is real. Hugging Face redirects to its storage hosts.
+const isModelHost = (href: string) => /(^|\.)(huggingface|hf)\.co$/.test(new URL(href).hostname);
+
 function watch(page: Page) {
   page.setDefaultTimeout(5000);
   page.on("pageerror", (error) => failures.push(error.message));
@@ -35,7 +38,7 @@ function watch(page: Page) {
   });
   page.on("request", (req) => {
     const target = new URL(req.url());
-    if (target.origin !== url.origin && target.protocol !== "file:")
+    if (target.origin !== url.origin && target.protocol !== "file:" && !isModelHost(target.href))
       failures.push("Non-local request " + target.href);
   });
 }
@@ -93,9 +96,9 @@ try {
   watch(page);
   const modelRequests: string[] = [];
   page.on("request", (req) => {
-    const { pathname } = new URL(req.url());
-    if (/\/semantic\.js$|\/assets\/(?:model|runtime)\//.test(pathname))
-      modelRequests.push(pathname);
+    const href = req.url();
+    if (isModelHost(href) || /\/semantic\.js$|\/assets\/runtime\//.test(href))
+      modelRequests.push(href);
   });
   const input = page.getByRole("searchbox");
   const button = (name: string) => page.getByRole("button", { name, exact: true });
@@ -136,11 +139,11 @@ try {
   else {
     await status("1 related project for “login system”", 30_000);
     assert.deepEqual(await titles.allTextContents(), ["defuss-auth"]);
-    assert.ok(modelRequests.some((path) => path.endsWith("/model_q8.onnx.br")));
+    assert.ok(modelRequests.some((href) => href.endsWith("/model_q8.onnx.br")));
     modelRequests.length = 0;
     await page.reload();
     await status("1 related project for “login system”", 30_000);
-    const downloads = modelRequests.filter((path) => path.endsWith(".br"));
+    const downloads = modelRequests.filter(isModelHost);
     assert.deepEqual(downloads, [], "A reload must take the model from the browser cache");
     await input.fill("pizza recipe");
     await status("0 projects for “pizza recipe”");

@@ -46,12 +46,12 @@ The first query starts the download, so a visit without a search loads no model 
 
 | File | Size |
 | --- | --- |
-| ColBERT model with tokenizer, compressed with Brotli | 2.28 MB |
+| ColBERT model with tokenizer, compressed with Brotli, from Hugging Face | 2.28 MB |
 | ONNX Runtime for the CPU | 14.2 MB, or 3.65 MB if the host applies gzip |
 | `semantic.js` | 295 kB, or 91 kB with gzip |
 | Brotli decoder | 186 kB |
 
-The build copies ONNX Runtime and the decoder from the locked packages. The model files are in [assets/model/](assets/model/) and match the revision pinned in defuss-vectorsearch. The site serves all of them itself. Loading them from a CDN would keep the repository smaller, but it would run third-party code on the page and make the browser tests depend on the network.
+The browser downloads the model from its [Hugging Face repository](https://huggingface.co/kyr0/winzling-embed-SauerkrautLM-MoEdernColBERT-1.5M-weight-space-programming). defuss-vectorsearch pins the revision and checks the hash of each file, so the download cannot change unnoticed. ONNX Runtime and the decoder are code. The build copies them from the locked packages and the site serves them itself, which keeps third-party code off the page.
 
 ## Package versions
 
@@ -65,11 +65,11 @@ Results stay in memory for the current page. After a search changes the list, th
 
 HTTP navigation prepares each result with the router's abort signal. A local file has no HTTP origin. It uses the same search and commit functions with an AbortController for superseded requests. The static HTML remains useful when scripting is disabled.
 
-The generator validates slugs, categories and destination URLs, and escapes description and keyword text. Only generated cards enter the morph operation. The result announcement uses a plain text setter. Search runs locally, including the model. Query terms appear in the address bar and may reach the host on reload or when opening a shared URL. Local storage holds the theme and grid or list preference. The Cache API and IndexedDB hold the model files after the first search. The page has no analytics or third-party scripts.
+The generator validates slugs, categories and destination URLs, and escapes description and keyword text. Only generated cards enter the morph operation. The result announcement uses a plain text setter. Search runs locally, including the model. Its first download contacts Hugging Face, which sees the request but not the query. Query terms appear in the address bar and may reach the host on reload or when opening a shared URL. Local storage holds the theme and grid or list preference. The Cache API and IndexedDB hold the model files after the first search. The page has no analytics or third-party scripts.
 
 ## Verification
 
-Run `make verify` before publishing. The browser tests cover each category, both views, eight widths from 320 to 1600 pixels, keyboard controls, persistence, the About dialog, direct URLs and the local build. The browser reports offline during automated tests so the suite can verify links and fallback labels without contacting either registry. The HTTP run additionally checks history traversal, the two data responses and search by meaning with the real model, including a reload from the browser cache. The optional link audit checks status, content type and origin. It does not exercise external applications.
+Run `make verify` before publishing. The browser tests cover each category, both views, eight widths from 320 to 1600 pixels, keyboard controls, persistence, the About dialog, direct URLs and the local build. The browser reports offline during automated tests so the suite can verify links and fallback labels without contacting either registry. The HTTP run additionally checks history traversal, the two data responses and search by meaning with the real model, including a reload from the browser cache. Unit and browser tests download the model, so they need access to Hugging Face. The optional link audit checks status, content type and origin. It does not exercise external applications.
 
 The [CI workflow](.github/workflows/verify.yml) runs the same commands and checks that regenerating the site leaves the committed Pages files unchanged. To roll back, restore the previous source and matching Pages files together.
 
@@ -103,7 +103,7 @@ To refresh an entry, review its current introduction, update the description and
 
 - [Inter](https://github.com/rsms/inter) is a locally hosted Latin subset of the variable font. See [SIL Open Font License](assets/Inter-OFL.txt).
 - The package badges use the [npm wordmark](https://github.com/npm/logos) served from [npm.svg](assets/npm.svg).
-- The search model is [Winzling-reranker](https://huggingface.co/kyr0/winzling-embed-SauerkrautLM-MoEdernColBERT-1.5M-weight-space-programming), based on SauerkrautLM-MoEdernColBERT-1.5M. See [its license](assets/model/LICENSE.txt). It runs on [ONNX Runtime](https://github.com/microsoft/onnxruntime). See [MIT License](assets/ONNX-Runtime-LICENSE.txt).
+- The search model is [Winzling-reranker](https://huggingface.co/kyr0/winzling-embed-SauerkrautLM-MoEdernColBERT-1.5M-weight-space-programming), based on SauerkrautLM-MoEdernColBERT-1.5M. It uses the Apache License 2.0 and is not part of this repository. It runs on [ONNX Runtime](https://github.com/microsoft/onnxruntime). See [MIT License](assets/ONNX-Runtime-LICENSE.txt).
 - Project icons come from [Lucide](https://lucide.dev/). See [icon licenses](assets/Lucide-LICENSE.txt).
 - The About dialog uses the [defuss mascot](https://github.com/kyr0/defuss-shadcn/blob/main/docs/images/favicon.webp) from defuss-shadcn. The GitHub symbol follows [defuss-db](https://github.com/kyr0/defuss-db/blob/main/docs/index.html). See [project notices](assets/Project-Notices.txt).
 - The layered mark and isometric circuit illustration live in [mark.svg](assets/mark.svg) and [illustration.ts](src/illustration.ts).

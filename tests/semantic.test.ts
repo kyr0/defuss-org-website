@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, expect, test } from "bun:test";
-import { brotliDecompressSync } from "node:zlib";
+import { fileURLToPath } from "node:url";
 import type { Retriever } from "defuss-search";
 import { createColbertReranker } from "defuss-vectorsearch/onnx.js";
 import { projects } from "../scripts/destinations.ts";
@@ -7,15 +7,9 @@ import { createMeaning } from "../src/semantic.ts";
 import { createProjectSearch, documents } from "../src/search.ts";
 import type { Group } from "../src/catalog.ts";
 
-// The published model files, run by ONNX Runtime in Bun. The browser test covers the download.
-const colbert = createColbertReranker({
-  model: "1.5m",
-  device: "wasm",
-  loadFile: async (path) => {
-    const file = Bun.file(new URL("../assets/model/" + path + ".br", import.meta.url));
-    return new Uint8Array(brotliDecompressSync(await file.bytes()));
-  },
-});
+// The published model, run by ONNX Runtime in Bun. The first run downloads it from Hugging Face.
+const cacheDir = fileURLToPath(new URL("../.cache/models", import.meta.url));
+const colbert = createColbertReranker({ model: "1.5m", device: "wasm", cacheDir });
 let meaning: Retriever | undefined;
 const ranked = createProjectSearch(projects, () => meaning);
 const search = async (query: string, group: Group = "all") => {

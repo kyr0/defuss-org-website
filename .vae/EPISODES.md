@@ -23,3 +23,4 @@ Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC,
 2026-12-18T15:41:44Z s=c2b4551f FINDING src/search.ts:11 learn=test: tests/search.test.ts requires no word match for a Cyrillic query
 2026-12-18T15:41:44Z s=c2b4551f FINDING src/directory.ts:91 learn=none: wording is visual; the loading heading itself is tested
 2026-12-18T15:41:44Z s=c2b4551f FINDING bun.lock:19 learn=none: the difference depends on the local Bun version; a frozen install accepts both
+2026-12-18T18:04:38Z s=c2b4551f DONE fp=ed36316e9cdd cov=86.3% paths=ARCH.md,docs/semantic.js,scripts/e2e.ts,src/semantic.ts(+1)

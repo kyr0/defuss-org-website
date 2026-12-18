@@ -20,12 +20,12 @@ export async function createMeaning(
   });
 }
 
-// The model, its decoder and ONNX Runtime come from this site, next to this module.
+// The model comes from Hugging Face. defuss-vectorsearch pins its revision and checks the hash
+// of each file. The decoder and ONNX Runtime are code, so they come from this site.
 export function loadMeaning(documents: readonly StrategyDocument[]) {
   const asset = (path: string) => new URL("assets/" + path, import.meta.url).href;
   const colbert = createColbertReranker({
     model: "1.5m",
-    modelBaseUrl: asset("model/"),
     brotliWasm: asset("runtime/decompressor.wasm"),
     wasmPaths: asset("runtime/"),
   });
